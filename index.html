@@ -448,6 +448,23 @@ tbody tr:hover{background:#f5f8ff;}
 .ohx-note ol>li{font-weight:800;margin-bottom:3px;line-height:1.5;}
 .ohx-note ol>li span{font-weight:600;}
 .ohx-note i{font-weight:700;}
+.ohx-note li.nl{cursor:pointer;border-radius:6px;transition:background .15s;}
+.ohx-note li.nl:hover{background:#eef3ff;}
+.ohx-note li.nl .nl-cta{font-size:10.5px;font-weight:700;color:#2f6fe4;margin-left:6px;white-space:nowrap;}
+.npm-back{position:fixed;inset:0;background:rgba(10,18,45,.45);z-index:100000;display:flex;align-items:center;justify-content:center;font-family:'Plus Jakarta Sans',sans-serif;}
+.npm{background:#fff;border-radius:14px;width:min(920px,94vw);max-height:80vh;display:flex;flex-direction:column;box-shadow:0 18px 50px rgba(10,18,45,.35);overflow:hidden;}
+.npm-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:16px 20px;background:#14214d;color:#fff;}
+.npm-head h3{margin:0;font-size:16px;font-weight:800;}
+.npm-head p{margin:3px 0 0;font-size:12px;color:#c9d4f2;}
+.npm-x{background:none;border:0;color:#fff;font-size:22px;line-height:1;cursor:pointer;padding:0 4px;}
+.npm-body{overflow:auto;padding:6px 20px 16px;}
+.npm-sec{font-size:12.5px;font-weight:800;color:#14214d;margin:14px 0 6px;}
+.npm-sec .add{color:#0f8a5f;} .npm-sec .rem{color:#d6334a;}
+.npm table{width:100%;border-collapse:collapse;font-size:12.5px;}
+.npm th{text-align:left;background:#f3f5fa;color:#4a5576;font-weight:700;padding:7px 8px;border-bottom:1px solid #e3e7f1;position:sticky;top:0;}
+.npm td{padding:7px 8px;white-space:nowrap;border-bottom:1px solid #eef1f7;color:#14214d;}
+.npm td.np{font-weight:800;white-space:nowrap;}
+.npm td.no{color:#8a93ad;width:28px;}
 .ohx-table{table-layout:fixed;width:100%;min-width:0;border-collapse:separate;border-spacing:0;font-size:14px;border-radius:12px;overflow:hidden;border:1px solid #e3e7f1;box-shadow:0 2px 8px rgba(22,34,74,.05);height:100%;}
 .ohx-table thead th{background:#1d2b57;color:#fff;font-size:13.5px;font-weight:700;text-transform:none;letter-spacing:0;padding:13px 12px;cursor:default;border:none;}
 .ohx-table thead th:hover{color:#fff;}
@@ -2552,14 +2569,39 @@ function renderPoster(rows, P, opts){
       return Array.from(g.entries()).sort((a,b)=>b[1]-a[1]).map(([k,c])=>`${escapeHtml(k)} ${c}`).join(', '); };
     const net = currTotal-prevTotal;
     let items = '';
-    if(added.length) items += `<li>${added.length} Unit penambahan <span>— ${bySite(added)}</span></li>`;
-    if(removed.length) items += `<li>${removed.length} Unit pengurangan <span>— ${bySite(removed)}</span></li>`;
+    NOTE_DETAIL[P] = {added, removed, currLabel, prevLabel};
+    const cta = '<em class="nl-cta">lihat nopol ›</em>';
+    if(added.length) items += `<li class="nl" onclick="openNopolPopup('${P}','added')" title="Klik untuk lihat nopol">${added.length} Unit penambahan <span>— ${bySite(added)}</span>${cta}</li>`;
+    if(removed.length) items += `<li class="nl" onclick="openNopolPopup('${P}','removed')" title="Klik untuk lihat nopol">${removed.length} Unit pengurangan <span>— ${bySite(removed)}</span>${cta}</li>`;
     if(!items) items = `<li>Tidak ada perubahan unit</li>`;
     note.innerHTML = `${noteIcon}<b class="t">NOTE : vs ${escapeHtml(prevLabel)} (net ${net>=0?'+':''}${net} unit)</b><ol>${items}</ol>`;
   }
 
   $('onhandDonutCaption').innerHTML = curr ? `<svg width="14" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg> ${katKeys.length} Sites · ${buKeys.length} BU` : '-';
 }
+
+const NOTE_DETAIL = {};
+function openNopolPopup(P, which){
+  const d = NOTE_DETAIL[P]; if(!d) return;
+  closeNopolPopup();
+  const sec = (arr, title, cls)=>{
+    if(!arr.length) return '';
+    const list = [...arr].sort((a,b)=>(classifySiteGroup(a)||'').localeCompare(classifySiteGroup(b)||'') || String(a.NOPOL).localeCompare(String(b.NOPOL)));
+    return `<div class="npm-sec"><span class="${cls}">${title}</span> · ${arr.length} unit</div>
+      <table><thead><tr><th>#</th><th>NOPOL</th><th>Site</th><th>Site Name</th><th>Type Armada</th><th>Owner</th><th>BU</th></tr></thead><tbody>` +
+      list.map((r,i)=>`<tr><td class="no">${i+1}</td><td class="np">${escapeHtml(r.NOPOL||'-')}</td><td>${escapeHtml(classifySiteGroup(r)||'-')}</td><td>${escapeHtml(r['Site Name']||'-')}</td><td>${escapeHtml(r['Type Armada']||'-')}</td><td>${escapeHtml(r.Owner||'-')}</td><td>${escapeHtml(r['BU Site']||'-')}</td></tr>`).join('') +
+      `</tbody></table>`;
+  };
+  const body = which==='added' ? sec(d.added,'Penambahan','add') : which==='removed' ? sec(d.removed,'Pengurangan','rem')
+             : sec(d.added,'Penambahan','add') + sec(d.removed,'Pengurangan','rem');
+  const back = document.createElement('div');
+  back.className='npm-back'; back.id='npmBack';
+  back.innerHTML = `<div class="npm" role="dialog" aria-modal="true"><div class="npm-head"><div><h3>Detail Nopol — ${which==='removed'?'Pengurangan':'Penambahan'} Unit</h3><p>${escapeHtml(d.currLabel)} vs ${escapeHtml(d.prevLabel)}</p></div><button class="npm-x" aria-label="Tutup">×</button></div><div class="npm-body">${body}</div></div>`;
+  back.addEventListener('click', e=>{ if(e.target===back || e.target.classList.contains('npm-x')) closeNopolPopup(); });
+  (document.fullscreenElement || document.body).appendChild(back);
+}
+function closeNopolPopup(){ const b=document.getElementById('npmBack'); if(b) b.remove(); }
+document.addEventListener('keydown', e=>{ if(e.key==='Escape') closeNopolPopup(); });
 
 function renderOnHandSlide1(rows){ renderPoster(rows, '', {}); }
 
