@@ -27304,7 +27304,7 @@ Nov-26,A9995ZA,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodeta
 Nov-26,A9996ZA,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,5,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
 Nov-26,A8042ZS,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,4,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
 Nov-26,A8043ZS,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,4,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
-Nov-26,A8133ZS,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,4,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Nov-26,A8133ZS,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,4,MR CDP,On Hand - Tagihan,20592000.0,0.0,0.0,20592000.0
 Nov-26,A8041ZS,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,5,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
 Nov-26,A9993ZA,NDC,JABABEKA HCI CDP,HCI,TRACTOR HEAD,CDP-NIAGA,Cikarang,Jabodetabek,5,MR CDP,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
 Nov-26,MR012021,NDC,JABABEKA HCI CDP,HCI,LANDING CASSIS,CDP-NIAGA,Cikarang,Jabodetabek,5,MR CDP,On Hand - Tagihan,0.0,0.0,0.0,0.0
@@ -28110,3 +28110,825 @@ Nov-26,A8102VC,SDC,HCI PALU,HCI,CDE LC,NIAGA,Palu,Sulawesi,2,MR,On Hand - Tagiha
 Nov-26,A8409VB,SDC,HCI LOMBOK,HCI,CDE LC,NIAGA,Mataram,Lainnya,2,MR,On Hand - Tagihan,8533000.0,0.0,0.0,8533000.0
 Nov-26,A8756VB,SDC,HCI LOMBOK,HCI,PICKUP,NIAGA,Mataram,Lainnya,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
 Nov-26,A8447ZS,SDC,HCI KUPANG,HCI,CDE LC,NIAGA,Kupang,Lainnya,4,MR,On Hand - Tagihan,8148000.0,0.0,0.0,8148000.0
+Dec-26,B328KG,,D OFFICE,,,PASSENGER,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,10685000.0,0.0,0.0,10685000.0
+Dec-26,B328YC,,D OFFICE,,,PASSENGER,Jakarta,Jabodetabek,9,MR,On Hand - Tagihan,5394100.0,0.0,0.0,5394100.0
+Dec-26,B328GD,,,,,PASSENGER,Jakarta,Jabodetabek,9,MR,On Hand - Tagihan,5394100.0,0.0,0.0,5394100.0
+Dec-26,B328PAS,,,,,PASSENGER,Jakarta,Jabodetabek,4,MR,On Hand - Tagihan,6116000.0,0.0,0.0,6116000.0
+Dec-26,B2418SON,,,,,PASSENGER,Jakarta,Jabodetabek,9,MR,On Hand - Tagihan,3927000.0,0.0,0.0,3927000.0
+Dec-26,B328PG,,,,,PASSENGER,Jakarta,Jabodetabek,3,MR,On Hand - Tagihan,6268000.0,0.0,0.0,6268000.0
+Dec-26,B1366HOU,,,,,PASSENGER,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,5023000.0,0.0,0.0,5023000.0
+Dec-26,B328NIP,,,,,PASSENGER,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,7961000.0,0.0,0.0,7961000.0
+Dec-26,B8888JV,,,,,PASSENGER,Jakarta,Jabodetabek,6,MR,On Hand - Tagihan,9337000.0,0.0,0.0,9337000.0
+Dec-26,A9991ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A9992ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A9994ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A9995ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A9996ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A8042ZS,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A8043ZS,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A8133ZS,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A8041ZS,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,A9993ZA,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,22880000.0,0.0,0.0,22880000.0
+Dec-26,MR012021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR022021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR032021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR042021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR052021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR062021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR072021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR082021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR092021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR102021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR112021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR122021,,,,,NIAGA,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR132021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR142021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR152021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR162021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR172021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR182021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR192021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,MR202021,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,B9055BEN,,,,,NIAGA,Cikarang,Jabodetabek,13,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9061BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9062BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9063BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9064BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9070BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9072BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU480323,,,,,NIAGA,Cikarang,Jabodetabek,16,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU480321,,,,,NIAGA,Cikarang,Jabodetabek,16,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU480325,,,,,NIAGA,Cikarang,Jabodetabek,16,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B1496HFA,,,,,PASSENGER,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,B1494HFA,,,,,PASSENGER,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,B5269BLI,,,,,MOTOR,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,628000.0,0.0,0.0,628000.0
+Dec-26,B5709BLU,,,,,MOTOR,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,903000.0,0.0,0.0,903000.0
+Dec-26,B328HCI,,,,,PASSENGER,Cikarang,Jabodetabek,10,MR,On Hand - Tagihan,3796000.0,0.0,0.0,3796000.0
+Dec-26,B328HRD,,,,,PASSENGER,Cikarang,Jabodetabek,3,MR,On Hand - Tagihan,5885000.0,0.0,0.0,5885000.0
+Dec-26,A8415VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,A8417VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,A8373WX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8507XY,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,5669000.0,0.0,0.0,5669000.0
+Dec-26,A8446ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8452ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8463ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8451ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8445ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8340YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8629VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8632VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8630VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8617VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8618VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8620VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8631VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8619VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,5853000.0,0.0,0.0,5853000.0
+Dec-26,A8986XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8988XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8974XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8987XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8637VA,,,,,NIAGA,Cikarang,Jabodetabek,17,MR,On Hand - Tagihan,10241000.0,0.0,0.0,10241000.0
+Dec-26,A8638VA,,,,,NIAGA,Cikarang,Jabodetabek,17,MR,On Hand - Tagihan,10241000.0,0.0,0.0,10241000.0
+Dec-26,A8309YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8313YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8284VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,18505000.0,0.0,0.0,18505000.0
+Dec-26,A8146YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8186YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8964ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,B9942SCF,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,B9940SCF,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8963ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8961ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8960ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8959ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8962ZD,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,B9938SCF,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8571ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8569ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8573ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8736ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8661ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8608ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8658ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8654ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8872ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8655ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8885ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8656ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8652ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8886ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8883ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8123ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8657ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8884ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8147ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8122ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8126ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8125ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8378ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8491ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8482ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8489ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8486ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8493ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8490ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8487ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8492ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8184ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,8548000.0,0.0,0.0,8548000.0
+Dec-26,A8178ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,8548000.0,0.0,0.0,8548000.0
+Dec-26,A8192ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,8548000.0,0.0,0.0,8548000.0
+Dec-26,A8104ZF,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8605ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8077ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8499ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8603ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8698XZ,,,,,NIAGA,Cikarang,Jabodetabek,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8720VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8909VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8815VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8813VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8073VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8384000.0,0.0,0.0,8384000.0
+Dec-26,A8151VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8232VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8237VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8230VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8268VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8598000.0,0.0,0.0,8598000.0
+Dec-26,A8148VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,9379000.0,0.0,0.0,9379000.0
+Dec-26,A8236VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10883000.0,0.0,0.0,10883000.0
+Dec-26,A8235VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8881ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8078ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8873ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8076ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8513VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8516VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8548VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8549VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8572VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8569VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8509VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8283VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8274VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8413VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,A8325VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,17826000.0,0.0,0.0,17826000.0
+Dec-26,B9642SCE,,,,,NIAGA,Cikarang,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8012ZV,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8607WX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8386VX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8976XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,B9015SCF,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,B9018SCF,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8157ZC,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8232ZC,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,B9747SCE,,,,,NIAGA,Cikarang,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8710ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8709ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8541ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8506ZD,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8088VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,B9065BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9058BEN,,,,,NIAGA,Cikarang,Jabodetabek,13,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9066BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,A8416VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,FUKU830013,,,,,NIAGA,Cikarang,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU830008,,,,,NIAGA,Cikarang,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU710001,,,,,NIAGA,Cikarang,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU830011,,,,,NIAGA,Cikarang,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B3087BLJ,,,,,MOTOR,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,540000.0,0.0,0.0,540000.0
+Dec-26,B1570HFA,,,,,PASSENGER,Cikarang,Jabodetabek,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,B328YES,,,,,PASSENGER,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,6116000.0,0.0,0.0,6116000.0
+Dec-26,B2441BNR,,,,,PASSENGER,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,3955000.0,0.0,0.0,3955000.0
+Dec-26,A8614XA,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8689XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8692XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8693XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8443ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8903ZY,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,5782000.0,0.0,0.0,5782000.0
+Dec-26,A8456XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8536XA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8465VA,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8935VA,,,,,NIAGA,Cikarang,Jabodetabek,17,MR,On Hand - Tagihan,10241000.0,0.0,0.0,10241000.0
+Dec-26,A8664VA,,,,,NIAGA,Cikarang,Jabodetabek,17,MR,On Hand - Tagihan,10241000.0,0.0,0.0,10241000.0
+Dec-26,A8310YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8311YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8737ZE,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8145ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8882ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8127ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8185ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,A8182ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,A8753XZ,,,,,NIAGA,Cikarang,Jabodetabek,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8633XZ,,,,,NIAGA,Cikarang,Jabodetabek,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,B9943SCF,,,,,NIAGA,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8752XZ,,,,,NIAGA,Cikarang,Jabodetabek,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8063VB,,,,,NIAGA,Cikarang,Jabodetabek,3,MR,On Hand - Tagihan,15997000.0,0.0,0.0,15997000.0
+Dec-26,A8062VB,,,,,NIAGA,Cikarang,Jabodetabek,3,MR,On Hand - Tagihan,15997000.0,0.0,0.0,15997000.0
+Dec-26,A8517VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8518VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8519VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8520VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8521VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8523VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8556VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8559VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8563VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8557VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8560VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8562VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8715VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8719VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8723VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8917WX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,2119000.0,0.0,0.0,2119000.0
+Dec-26,A8561VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8714VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8913VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8916VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8960VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8917VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8104VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8079VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8100VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8152VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8229VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8225VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8227VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8231VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8238VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8984VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8652XY,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,5669000.0,0.0,0.0,5669000.0
+Dec-26,A8285VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,18505000.0,0.0,0.0,18505000.0
+Dec-26,A8494YX,,,,,NIAGA,Cikarang,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8286VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,18505000.0,0.0,0.0,18505000.0
+Dec-26,A8472VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8475VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8479VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8634XZ,,,,,NIAGA,Cikarang,Jabodetabek,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8511VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8521VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8507VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8517VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8550VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8522VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8508VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8729ZF,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8794VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8046ZX,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8279VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8227VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8281VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8276VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8518VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,11839000.0,0.0,0.0,11839000.0
+Dec-26,A8002XW,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8051XA,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,B9190SDB,,,,,NIAGA,Cikarang,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8414VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,24873000.0,0.0,0.0,24873000.0
+Dec-26,B9020BEA,,,,,NIAGA,Cikarang,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9011BEA,,,,,NIAGA,Cikarang,Jabodetabek,16,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9056BEN,,,,,NIAGA,Cikarang,Jabodetabek,13,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9059BEN,,,,,NIAGA,Cikarang,Jabodetabek,13,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9057BEN,,,,,NIAGA,Cikarang,Jabodetabek,13,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,A8437ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8481ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8801XZ,,,,,NIAGA,Jakarta,Jabodetabek,11,MR,On Hand - Tagihan,4522000.0,0.0,0.0,4522000.0
+Dec-26,A8537ZF,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8721VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8717VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8757VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8759VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8912VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8910VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8020VC,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8542XB,,,,,NIAGA,Jakarta,Jabodetabek,3,MR,On Hand - Tagihan,3395000.0,0.0,0.0,3395000.0
+Dec-26,A8237VD,,,,,NIAGA,Cikarang,Jabodetabek,0,MR,On Hand - Tagihan,4300000.0,0.0,0.0,4300000.0
+Dec-26,B9068BEN,,,,,NIAGA,Cikarang,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B2237SYQ,,,,,PASSENGER,Cikarang,Jabodetabek,8,MR,On Hand - Tagihan,3088000.0,0.0,0.0,3088000.0
+Dec-26,B2559BNR,,,,,PASSENGER,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,3955000.0,0.0,0.0,3955000.0
+Dec-26,A8503ZX,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8048ZX,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8976XY,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,5669000.0,0.0,0.0,5669000.0
+Dec-26,A8908XY,,,,,NIAGA,Cikarang,Jabodetabek,15,MR,On Hand - Tagihan,5669000.0,0.0,0.0,5669000.0
+Dec-26,A8098ZH,,,,,NIAGA,Cikarang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8339ZS,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,7968000.0,0.0,0.0,7968000.0
+Dec-26,A8432ZS,,,,,NIAGA,Cikarang,Jabodetabek,4,MR,On Hand - Tagihan,8148000.0,0.0,0.0,8148000.0
+Dec-26,A8159ZC,,,,,NIAGA,Cikarang,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,B9320SCE,,,,,NIAGA,Cikarang,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8721ZV,,,,,NIAGA,Cikarang,Jabodetabek,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,A8553VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,A8961VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,9379000.0,0.0,0.0,9379000.0
+Dec-26,A8983VB,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,A8017VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,A8373VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,4141000.0,0.0,0.0,4141000.0
+Dec-26,A8304VC,,,,,NIAGA,Cikarang,Jabodetabek,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,A8476VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8486VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9638000.0,0.0,0.0,9638000.0
+Dec-26,A8505VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8520VC,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8230VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8371WX,,,,,NIAGA,Cikarang,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8811VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,6187000.0,0.0,0.0,6187000.0
+Dec-26,A8790VD,,,,,NIAGA,Jakarta,Jabodetabek,1,MR,On Hand - Tagihan,6187000.0,0.0,0.0,6187000.0
+Dec-26,A8791VD,,,,,NIAGA,Cikarang,Jabodetabek,1,MR,On Hand - Tagihan,6187000.0,0.0,0.0,6187000.0
+Dec-26,B3022SHZ,,,,,MOTOR,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,540000.0,0.0,0.0,540000.0
+Dec-26,B2685UBI,,,,,PASSENGER,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,2041900.0,0.0,0.0,2041900.0
+Dec-26,B1045HFA,,,,,PASSENGER,Cikupa,Jabodetabek,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,B1578HFA,,,,,PASSENGER,Cikupa,Jabodetabek,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,B328UV,,,,,PASSENGER,Cikupa,Jabodetabek,4,MR,On Hand - Tagihan,6116000.0,0.0,0.0,6116000.0
+Dec-26,B1037HOE,,,,,PASSENGER,Cikupa,Jabodetabek,3,MR,On Hand - Tagihan,5885000.0,0.0,0.0,5885000.0
+Dec-26,B2679UBI,,,,,PASSENGER,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,2041900.0,0.0,0.0,2041900.0
+Dec-26,TCIU9942759,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,TCIU9942738,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU5034964,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU7100169,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU8300177,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,FUKU8300069,,,,,NIAGA,Cikupa,Jabodetabek,14,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9067BEN,,,,,NIAGA,Cikupa,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9069BEN,,,,,NIAGA,Cikupa,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,B9071BEN,,,,,NIAGA,Cikupa,Jabodetabek,12,BU,On Hand,0.0,0.0,0.0,0.0
+Dec-26,A8619WX,,,,,NIAGA,Cikupa,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8326VX,,,,,NIAGA,Cikupa,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8471YX,,,,,NIAGA,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8494ZY,,,,,NIAGA,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8187YX,,,,,NIAGA,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8744XA,,,,,NIAGA,Cikupa,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8747XA,,,,,NIAGA,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8712XA,,,,,NIAGA,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8767ZA,,,,,NIAGA,Cikupa,Jabodetabek,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,A8849ZA,,,,,NIAGA,Cikupa,Jabodetabek,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,A8359ZA,,,,,NIAGA,Cikupa,Jabodetabek,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,B9017SCF,,,,,NIAGA,Cikupa,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8529XA,,,,,NIAGA,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,A8495YX,,,,,NIAGA,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8625YX,,,,,NIAGA,Cikupa,Jabodetabek,14,MR,On Hand - Tagihan,11218000.0,0.0,0.0,11218000.0
+Dec-26,A8703ZE,,,,,NIAGA,Cikupa,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,B9941SCF,,,,,NIAGA,Cikupa,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,B9939SCF,,,,,NIAGA,Cikupa,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8607ZF,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8874ZF,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8128ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8144ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8495ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8496ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8544ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8541ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8542ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,5975000.0,0.0,0.0,5975000.0
+Dec-26,A8543ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,5975000.0,0.0,0.0,5975000.0
+Dec-26,A8465ZT,,,,,NIAGA,Cikupa,Jabodetabek,5,MR,On Hand - Tagihan,7628000.0,0.0,0.0,7628000.0
+Dec-26,A8502ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8140ZV,,,,,NIAGA,Cikupa,Jabodetabek,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,A8064VB,,,,,NIAGA,Cikupa,Jabodetabek,3,MR,On Hand - Tagihan,15997000.0,0.0,0.0,15997000.0
+Dec-26,A8086VB,,,,,NIAGA,Cikupa,Jabodetabek,3,MR,On Hand - Tagihan,15997000.0,0.0,0.0,15997000.0
+Dec-26,A8121VB,,,,,NIAGA,Cikupa,Jabodetabek,3,MR,On Hand - Tagihan,18047000.0,0.0,0.0,18047000.0
+Dec-26,A8120VB,,,,,NIAGA,Cikupa,Jabodetabek,3,MR,On Hand - Tagihan,18047000.0,0.0,0.0,18047000.0
+Dec-26,A8647VB,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8914VB,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8959VB,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8905VB,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8077VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8098VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8096VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8097VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8103VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8101VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8074VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8150VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8149VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,A8233VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8471VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8470VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8477VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8512VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8506VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8487VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8519VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8275VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8231VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8277VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8278VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8280VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8442VD,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9526000.0,0.0,0.0,9526000.0
+Dec-26,B9402SDA,,,,,NIAGA,Cikupa,Jabodetabek,13,MR,On Hand - Tagihan,5346000.0,0.0,0.0,5346000.0
+Dec-26,A8570VD,,,,,NIAGA,Cikupa,Jabodetabek,0,MR,On Hand - Tagihan,17826000.0,0.0,0.0,17826000.0
+Dec-26,A8607VD,,,,,NIAGA,Cikupa,Jabodetabek,0,MR,On Hand - Tagihan,9526000.0,0.0,0.0,9526000.0
+Dec-26,A8189ZV,,,,,NIAGA,Cikupa,Jabodetabek,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,A8078VC,,,,,NIAGA,Cikupa,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,B9937SCF,,,,,NIAGA,Cikupa,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8041ZW,,,,,NIAGA,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,2189000.0,0.0,0.0,2189000.0
+Dec-26,A8043ZX,,,,,NIAGA,Cikupa,Jabodetabek,15,MR,On Hand - Tagihan,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8996ZD,,,,,NIAGA,Cikupa,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8485ZH,,,,,NIAGA,Cikupa,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8565WX,,,,,NIAGA,Cikupa,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,B9013SCF,,,,,NIAGA,Cikupa,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8713XA,,,,,NIAGA,Cikupa,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8510VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8518VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8514VC,,,,,NIAGA,Cikupa,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,B2166UBA,,,,,PASSENGER,Sidoarjo,Jawa Timur,14,MR,On Hand - Tagihan,1484000.0,0.0,0.0,1484000.0
+Dec-26,B1798HOC,,,,,PASSENGER,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,5023000.0,0.0,0.0,5023000.0
+Dec-26,B2149SIV,,,,,PASSENGER,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,4023000.0,0.0,0.0,4023000.0
+Dec-26,W1252RZ,,,,,PASSENGER,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,5143000.0,0.0,0.0,5143000.0
+Dec-26,W9629PG,,,,,NIAGA,Sidoarjo,Jawa Timur,10,MR,On Hand - Tagihan,2394000.0,0.0,0.0,2394000.0
+Dec-26,W8554QC,,,,,NIAGA,Sidoarjo,Jawa Timur,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,N8764BF,,,,,NIAGA,Sidoarjo,Jawa Timur,15,MR,On Hand - Tagihan,2118000.0,0.0,0.0,2118000.0
+Dec-26,W8157QA,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8384000.0,0.0,0.0,8384000.0
+Dec-26,A8572ZE,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,W8819QB,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,W8850QD,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,W8656QE,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,W8907PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8908PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8479QD,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8555QC,,,,,NIAGA,Sidoarjo,Jawa Timur,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,W8744PV,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8653ZF,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,W8519QE,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8342QA,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8224QB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8225QB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8262QC,,,,,NIAGA,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8451VD,,,,,NIAGA,Sidoarjo,Jawa Timur,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,W8909PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8037QF,,,,,NIAGA,Sidoarjo,Jawa Timur,0,MR,On Hand - Tagihan,9526000.0,0.0,0.0,9526000.0
+Dec-26,W8263QC,,,,,NIAGA,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,W8152QK,,,,,NIAGA,Sidoarjo,Jawa Timur,5,MR,On Hand - Tagihan,7513000.0,0.0,0.0,7513000.0
+Dec-26,W8890NU,,,,,NIAGA,Sidoarjo,Jawa Timur,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,W8894NU,,,,,NIAGA,Sidoarjo,Jawa Timur,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,W8551PV,,,,,NIAGA,Sidoarjo,Jawa Timur,13,MR,On Hand - Tagihan,2155000.0,0.0,0.0,2155000.0
+Dec-26,W8911PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8746PV,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8745PV,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8906PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8847QD,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8851QD,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,W8478QD,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8581QD,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8582QD,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8518QE,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,W8520QE,,,,,NIAGA,Sidoarjo,Jawa Timur,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8064ZV,,,,,NIAGA,Sidoarjo,Jawa Timur,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,W8095QK,,,,,NIAGA,Sidoarjo,Jawa Timur,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,A8524VB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,W8194QA,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8195QA,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8910PS,,,,,NIAGA,Sidoarjo,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,W8372QE,,,,,NIAGA,Sidoarjo,Jawa Timur,0,MR,On Hand - Tagihan,24873000.0,0.0,0.0,24873000.0
+Dec-26,A8452VD,,,,,NIAGA,Sidoarjo,Jawa Timur,0,MR,On Hand - Tagihan,23885000.0,0.0,0.0,23885000.0
+Dec-26,W8081QB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8082QB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,W8108QB,,,,,NIAGA,Sidoarjo,Jawa Timur,2,MR,On Hand - Tagihan,19333000.0,0.0,0.0,19333000.0
+Dec-26,W1345YH,,,,,PASSENGER,Sidoarjo,Jawa Timur,5,MR,On Hand - Tagihan,3990000.0,0.0,0.0,3990000.0
+Dec-26,W8265QC,,,,,NIAGA,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,W8264QC,,,,,NIAGA,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,W8152QE,,,,,NIAGA,Sidoarjo,Jawa Timur,1,MR,On Hand - Tagihan,10845000.0,0.0,0.0,10845000.0
+Dec-26,A8205VX,,,,,NIAGA,Bekasi,Jabodetabek,13,MR,On Hand - Tagihan,2525000.0,0.0,0.0,2525000.0
+Dec-26,A8471ZE,,,,,NIAGA,Bekasi,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8542ZE,,,,,NIAGA,Bekasi,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8565VC,,,,,NIAGA,Bekasi,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8480ZH,,,,,NIAGA,Bekasi,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,B9708SCE,,,,,NIAGA,Tangerang,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8606ZF,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8515VC,,,,,NIAGA,Tangerang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8638ZF,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8153ZH,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8498ZH,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8025ZC,,,,,NIAGA,Tangerang,Jabodetabek,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,A8523VC,,,,,NIAGA,Tangerang,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8799XZ,,,,,NIAGA,Jakarta,Jabodetabek,11,MR,On Hand - Tagihan,4522000.0,0.0,0.0,4522000.0
+Dec-26,B9381SCG,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8126ZF,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8421ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8718VB,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8821XA,,,,,NIAGA,Bandung,Bandung Raya,12,MR,On Hand - Tagihan,2389032.0,0.0,0.0,2389032.0
+Dec-26,A8304XY,,,,,NIAGA,Bandung,Bandung Raya,11,MR,On Hand - Tagihan,2714000.0,0.0,0.0,2714000.0
+Dec-26,A8325VX,,,,,NIAGA,Bandung,Bandung Raya,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8915WX,,,,,NIAGA,Bogor,Jabodetabek,13,MR,On Hand - Tagihan,2525000.0,0.0,0.0,2525000.0
+Dec-26,A8026ZC,,,,,NIAGA,Bogor,Jabodetabek,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,A8187ZV,,,,,NIAGA,Bogor,Jabodetabek,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,F8966BF,,,,,NIAGA,Bogor,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,B9321SCE,,,,,NIAGA,Jakarta,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,B9304SCE,,,,,NIAGA,Jakarta,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8472ZE,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8483ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8077ZC,,,,,NIAGA,Depok,Jabodetabek,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,B9351SCG,,,,,NIAGA,Depok,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8297ZY,,,,,NIAGA,Depok,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8882ZX,,,,,NIAGA,Depok,Jabodetabek,15,MR,On Hand - Tagihan,2223000.0,0.0,0.0,2223000.0
+Dec-26,A8564VC,,,,,NIAGA,Jakarta,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,B9803SCF,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8498ZF,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8423ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8419ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8436ZH,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8873ZX,,,,,NIAGA,Bandung,Bandung Raya,11,MR,On Hand - Tagihan,2714000.0,0.0,0.0,2714000.0
+Dec-26,B9643SCE,,,,,NIAGA,Bandung,Bandung Raya,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8707ZE,,,,,NIAGA,Bandung,Bandung Raya,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,D8702FC,,,,,NIAGA,Bandung,Bandung Raya,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,B9126SCB,,,,,NIAGA,Jakarta,Jabodetabek,13,MR,On Hand - Tagihan,2192000.0,0.0,0.0,2192000.0
+Dec-26,A8477ZD,,,,,NIAGA,Jakarta,Jabodetabek,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,A8627ZE,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8876ZF,,,,,NIAGA,Jakarta,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,DK8388DL,,,,,NIAGA,Kuta,Bali & Nusra,13,MR,On Hand - Tagihan,733065.0,0.0,0.0,733065.0
+Dec-26,DK8549CQ,,,,,NIAGA,Kuta,Bali & Nusra,5,MR,On Hand - Tagihan,4067000.0,0.0,0.0,4067000.0
+Dec-26,A8437VX,,,,,NIAGA,Kuta,Bali & Nusra,13,MR,On Hand - Tagihan,2525000.0,0.0,0.0,2525000.0
+Dec-26,A8492XZ,,,,,NIAGA,Kuta,Bali & Nusra,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8154ZH,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,B9328D,,,,,NIAGA,Tangerang,Jabodetabek,10,MR,On Hand - Tagihan,2470000.0,0.0,0.0,2470000.0
+Dec-26,A8501ZH,,,,,NIAGA,Tangerang,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,N8560BH,,,,,NIAGA,Malang,Jawa Timur,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,N8166BG,,,,,NIAGA,Malang,Jawa Timur,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,N8272BH,,,,,NIAGA,Malang,Jawa Timur,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,DK8011DF,,,,,NIAGA,Denpasar,Bali & Nusra,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8342WX,,,,,NIAGA,Denpasar,Bali & Nusra,12,MR,On Hand - Tagihan,2645000.0,0.0,0.0,2645000.0
+Dec-26,A8897ZY,,,,,NIAGA,Denpasar,Bali & Nusra,14,MR,On Hand - Tagihan,2369000.0,0.0,0.0,2369000.0
+Dec-26,BG8598IH,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,3068000.0,0.0,0.0,3068000.0
+Dec-26,BG8541IH,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,3068000.0,0.0,0.0,3068000.0
+Dec-26,BG8871IH,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,3483000.0,0.0,0.0,3483000.0
+Dec-26,B9486SCE,,,,,NIAGA,Jakarta,Jabodetabek,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8274ZY,,,,,NIAGA,Jakarta,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8962ZY,,,,,NIAGA,Jakarta,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8127ZF,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,3283000.0,0.0,0.0,3283000.0
+Dec-26,A8601ZM,,,,,NIAGA,Jakarta,Jabodetabek,14,MR,On Hand - Tagihan,2142000.0,0.0,0.0,2142000.0
+Dec-26,A8824XA,,,,,NIAGA,Jakarta,Jabodetabek,12,MR,On Hand - Tagihan,2645000.0,0.0,0.0,2645000.0
+Dec-26,A8075VC,,,,,NIAGA,Jakarta,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8415VC,,,,,NIAGA,Jakarta,Jabodetabek,1,MR,On Hand - Tagihan,4141000.0,0.0,0.0,4141000.0
+Dec-26,H9628NA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8191ZV,,,,,NIAGA,Semarang,Jawa Tengah & DIY,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,H8259AF,,,,,NIAGA,Semarang,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,AB8685NH,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,A8406ZF,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,AB8380PH,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8810VB,,,,,NIAGA,Singkawang,Kalimantan,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8564VB,,,,,NIAGA,Aceh,Sumatera,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8031ZE,,,,,NIAGA,Aceh,Sumatera,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,DK8725BK,,,,,NIAGA,Denpasar,Bali & Nusra,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,DK8389DL,,,,,NIAGA,Denpasar,Bali & Nusra,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,DK8606AJ,,,,,NIAGA,Denpasar,Bali & Nusra,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,DK8633AJ,,,,,NIAGA,Denpasar,Bali & Nusra,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,A8274ZS,,,,,NIAGA,Denpasar,Bali & Nusra,4,MR,On Hand - Tagihan,3456000.0,0.0,0.0,3456000.0
+Dec-26,A8231ZC,,,,,NIAGA,Denpasar,Bali & Nusra,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8168ZD,,,,,NIAGA,Denpasar,Bali & Nusra,9,MR,On Hand - Tagihan,2518000.0,0.0,0.0,2518000.0
+Dec-26,W8610PV,,,,,NIAGA,Denpasar,Bali & Nusra,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,W8879NU,,,,,NIAGA,Denpasar,Bali & Nusra,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8516ZW,,,,,NIAGA,Denpasar,Bali & Nusra,11,MR,On Hand - Tagihan,4766000.0,0.0,0.0,4766000.0
+Dec-26,A8361ZA,,,,,NIAGA,Bali,Bali & Nusra,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,KT8993YH,,,,,NIAGA,Bali,Bali & Nusra,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,KT8527ZC,,,,,NIAGA,Bali,Bali & Nusra,4,MR,On Hand - Tagihan,5565000.0,0.0,0.0,5565000.0
+Dec-26,A8539ZE,,,,,NIAGA,Bali,Bali & Nusra,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,D8099FJ,,,,,NIAGA,Semarang,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,7980000.0,0.0,0.0,7980000.0
+Dec-26,A8601ZF,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8602ZF,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8604ZF,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8245XA,,,,,NIAGA,Bandung,Bandung Raya,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8750ZF,,,,,NIAGA,Bandung,Bandung Raya,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,D8934FV,,,,,NIAGA,Bandung,Bandung Raya,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,D8933FV,,,,,NIAGA,Bandung,Bandung Raya,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,D8935FV,,,,,NIAGA,Bandung,Bandung Raya,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8708ZE,,,,,NIAGA,Bandung,Bandung Raya,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8799ZF,,,,,NIAGA,Bandung,Bandung Raya,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8993ZD,,,,,NIAGA,Semarang,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,D8689FU,,,,,NIAGA,Bandung,Bandung Raya,3,MR,On Hand - Tagihan,2927000.0,0.0,0.0,2927000.0
+Dec-26,D8857FQ,,,,,NIAGA,Bandung,Bandung Raya,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,A8644VB,,,,,NIAGA,Banyuwangi,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8486VB,,,,,NIAGA,Banyuwangi,Jawa Timur,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8433ZU,,,,,NIAGA,Banyuwangi,Jawa Timur,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,A8705ZE,,,,,NIAGA,Bengkulu,Sumatera,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8084ZF,,,,,NIAGA,Bengkulu,Sumatera,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,F8446BH,,,,,NIAGA,Bogor,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8633WX,,,,,NIAGA,Bogor,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8634WX,,,,,NIAGA,Bogor,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8745XA,,,,,NIAGA,Bogor,Jabodetabek,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8186ZV,,,,,NIAGA,Bogor,Jabodetabek,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,A8331VX,,,,,NIAGA,Bogor,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,F8827BF,,,,,NIAGA,Bogor,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8603VX,,,,,NIAGA,Bogor,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,F8601AY,,,,,NIAGA,Bogor,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8505YX,,,,,NIAGA,Bogor,Jabodetabek,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,F8599AY,,,,,NIAGA,Bogor,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8503ZH,,,,,NIAGA,Bogor,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8234VC,,,,,NIAGA,Bogor,Jabodetabek,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8505ZD,,,,,NIAGA,Bogor,Jabodetabek,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8991ZD,,,,,NIAGA,Bogor,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8994ZD,,,,,NIAGA,Bogor,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8760VB,,,,,NIAGA,Bogor,Jabodetabek,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,F8480HW,,,,,NIAGA,Bogor,Jabodetabek,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,B9415SAH,,,,,NIAGA,Bogor,Jabodetabek,10,MR,On Hand - Tagihan,2394000.0,0.0,0.0,2394000.0
+Dec-26,A8645ZV,,,,,NIAGA,Bogor,Jabodetabek,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,F8150BH,,,,,NIAGA,Bogor,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8494ZH,,,,,NIAGA,Bogor,Jabodetabek,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8733WX,,,,,NIAGA,Cirebon,Bandung Raya,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8158ZC,,,,,NIAGA,Cirebon,Bandung Raya,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8327VX,,,,,NIAGA,Cirebon,Bandung Raya,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8705WX,,,,,NIAGA,Cirebon,Bandung Raya,13,MR,On Hand - Tagihan,2119000.0,0.0,0.0,2119000.0
+Dec-26,A8758VB,,,,,NIAGA,Dumai,Sumatera,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8021VC,,,,,NIAGA,Garut,Bandung Raya,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,D8659FI,,,,,NIAGA,Garut,Bandung Raya,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,A8566WX,,,,,NIAGA,Jambi,Sumatera,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8649VB,,,,,NIAGA,Jambi,Sumatera,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8853ZA,,,,,NIAGA,Jember,Jawa Timur,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,A8095ZC,,,,,NIAGA,Jember,Jawa Timur,9,MR,On Hand - Tagihan,2518000.0,0.0,0.0,2518000.0
+Dec-26,A8190ZV,,,,,NIAGA,Kediri,Jawa Timur,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,W8795PV,,,,,NIAGA,Kediri,Jawa Timur,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8653ZU,,,,,NIAGA,Kediri,Jawa Timur,5,MR,On Hand - Tagihan,7628000.0,0.0,0.0,7628000.0
+Dec-26,W8649QK,,,,,NIAGA,Kediri,Jawa Timur,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,A8376ZH,,,,,NIAGA,Lampung,Sumatera,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8508ZD,,,,,NIAGA,Lampung,Sumatera,9,MR,On Hand - Tagihan,4424194.0,0.0,0.0,4424194.0
+Dec-26,A8581ZF,,,,,NIAGA,Lampung,Sumatera,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,A8253WM,,,,,NIAGA,Lampung,Sumatera,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,A8150ZH,,,,,NIAGA,Lampung,Sumatera,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8874VA,,,,,NIAGA,Lampung,Sumatera,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8013ZV,,,,,NIAGA,Denpasar,Bali & Nusra,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,W8893NU,,,,,NIAGA,Malang,Jawa Timur,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,W8196QA,,,,,NIAGA,Malang,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,N8292BK,,,,,NIAGA,Malang,Jawa Timur,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,N8213BH,,,,,NIAGA,Malang,Jawa Timur,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8532ZD,,,,,NIAGA,Padang,Sumatera,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8654ZU,,,,,NIAGA,Padang,Sumatera,5,MR,On Hand - Tagihan,7628000.0,0.0,0.0,7628000.0
+Dec-26,BM8607QB,,,,,NIAGA,Padang,Sumatera,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,BK8814MG,,,,,NIAGA,Padang,Sumatera,15,MR,On Hand - Tagihan,3342000.0,0.0,0.0,3342000.0
+Dec-26,A8635ZR,,,,,NIAGA,Palangkaraya,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8099VC,,,,,NIAGA,Palangkaraya,Kalimantan,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8936VB,,,,,NIAGA,Palangkaraya,Kalimantan,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8992ZD,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8507ZD,,,,,NIAGA,Palembang,Sumatera,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,BG8573NX,,,,,NIAGA,Palembang,Sumatera,4,MR,On Hand - Tagihan,8348000.0,0.0,0.0,8348000.0
+Dec-26,A8796ZD,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8030ZE,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8213ZD,,,,,NIAGA,Palembang,Sumatera,9,MR,On Hand - Tagihan,2518000.0,0.0,0.0,2518000.0
+Dec-26,A8667VA,,,,,NIAGA,Palembang,Sumatera,12,MR,On Hand - Tagihan,2251000.0,0.0,0.0,2251000.0
+Dec-26,A8734ZE,,,,,NIAGA,Pekanbaru,Sumatera,8,MR,On Hand - Tagihan,7713000.0,0.0,0.0,7713000.0
+Dec-26,A8812VB,,,,,NIAGA,Pekanbaru,Sumatera,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8605VB,,,,,NIAGA,Pekanbaru,Sumatera,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8765ZD,,,,,NIAGA,Pekanbaru,Sumatera,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,BK8023LM,,,,,NIAGA,Pekanbaru,Sumatera,14,MR,On Hand - Tagihan,4612000.0,0.0,0.0,4612000.0
+Dec-26,A8716VB,,,,,NIAGA,Purwokerto,Jawa Tengah & DIY,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8533ZD,,,,,NIAGA,Purwokerto,Jawa Tengah & DIY,9,MR,On Hand - Tagihan,5486000.0,0.0,0.0,5486000.0
+Dec-26,A8649XA,,,,,NIAGA,Purwokerto,Jawa Tengah & DIY,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8648VB,,,,,NIAGA,Purwokerto,Jawa Tengah & DIY,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8179ZV,,,,,NIAGA,Semarang,Jawa Tengah & DIY,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,H8238QA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,H8625CA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,H8317PA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8637ZH,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,H9627NA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,10,MR,On Hand - Tagihan,2394000.0,0.0,0.0,2394000.0
+Dec-26,H8153LA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,9,MR,On Hand - Tagihan,2518000.0,0.0,0.0,2518000.0
+Dec-26,H9143CF,,,,,NIAGA,Semarang,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8146ZH,,,,,NIAGA,Semarang,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8975XA,,,,,NIAGA,Semarang,Jawa Tengah & DIY,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8450VB,,,,,NIAGA,Pematang Siantar,Sumatera,2,MR,On Hand - Tagihan,3510000.0,0.0,0.0,3510000.0
+Dec-26,BK8872MS,,,,,NIAGA,Pematang Siantar,Sumatera,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,D8932FV,,,,,NIAGA,Tasikmalaya,Bandung Raya,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8051XB,,,,,NIAGA,Tasikmalaya,Bandung Raya,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,AB8175I,,,,,NIAGA,Tegal,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8569ZV,,,,,NIAGA,Tegal,Jawa Tengah & DIY,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,A8013XW,,,,,NIAGA,Jakarta,Jabodetabek,15,MR,On Hand - Tagihan,4574000.0,0.0,0.0,4574000.0
+Dec-26,A8328VX,,,,,NIAGA,Jakarta,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,B9588HK,,,,,NIAGA,Jakarta,Jabodetabek,15,MR,On Hand - Tagihan,2070000.0,0.0,0.0,2070000.0
+Dec-26,A8530XA,,,,,NIAGA,Jakarta,Jabodetabek,12,MR,On Hand - Tagihan,5887000.0,0.0,0.0,5887000.0
+Dec-26,B9800SCF,,,,,NIAGA,Jakarta,Jabodetabek,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8913WX,,,,,NIAGA,Jakarta,Jabodetabek,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8570VC,,,,,NIAGA,Jakarta,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8571VC,,,,,NIAGA,Jakarta,Jabodetabek,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8256VX,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,13,MR,On Hand - Tagihan,4674000.0,0.0,0.0,4674000.0
+Dec-26,A8583ZY,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8725VA,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,AB8152PH,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,AB8144AB,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8180ZV,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,6,MR,On Hand - Tagihan,7525000.0,0.0,0.0,7525000.0
+Dec-26,A8995ZD,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,AB8663AA,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,4,MR,On Hand - Tagihan,8148000.0,0.0,0.0,8148000.0
+Dec-26,A8023VC,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8337ZS,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,4,MR,On Hand - Tagihan,7968000.0,0.0,0.0,7968000.0
+Dec-26,AB8110AB,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,AB8070PH,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8432XA,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8570ZV,,,,,NIAGA,Palopo,Sulawesi,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,DD8389QW,,,,,NIAGA,Palopo,Sulawesi,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,DD8165UE,,,,,NIAGA,Makassar,Sulawesi,3,MR,On Hand - Tagihan,8569000.0,0.0,0.0,8569000.0
+Dec-26,DD8633RG,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,DD8797SZ,,,,,NIAGA,Makassar,Sulawesi,7,MR,On Hand - Tagihan,3518000.0,0.0,0.0,3518000.0
+Dec-26,DD8772UF,,,,,NIAGA,Makassar,Sulawesi,2,MR,On Hand - Tagihan,4142000.0,0.0,0.0,4142000.0
+Dec-26,DD8140AK,,,,,NIAGA,Makassar,Sulawesi,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,DD8823SF,,,,,NIAGA,Makassar,Sulawesi,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,A8609ZF,,,,,NIAGA,Makassar,Sulawesi,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,DD8819SH,,,,,NIAGA,Makassar,Sulawesi,0,MR,On Hand - Tagihan,9726000.0,0.0,0.0,9726000.0
+Dec-26,DD8283SY,,,,,NIAGA,Makassar,Sulawesi,10,MR,On Hand - Tagihan,6851000.0,0.0,0.0,6851000.0
+Dec-26,B2705SOM,,,,,PASSENGER,Makassar,Sulawesi,9,MR,On Hand - Tagihan,3225750.0,0.0,0.0,3225750.0
+Dec-26,A8997ZD,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,DD8634RG,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,DD8632RG,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,7913000.0,0.0,0.0,7913000.0
+Dec-26,DD8987RG,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,DD8986RG,,,,,NIAGA,Makassar,Sulawesi,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,DD8705RM,,,,,NIAGA,Makassar,Sulawesi,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,DD8199SJ,,,,,NIAGA,Makassar,Sulawesi,6,MR,On Hand - Tagihan,3375000.0,0.0,0.0,3375000.0
+Dec-26,DD8195AK,,,,,NIAGA,Makassar,Sulawesi,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,DD8328KJ,,,,,NIAGA,Makassar,Sulawesi,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,DD8194AK,,,,,NIAGA,Makassar,Sulawesi,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,DD8394KL,,,,,NIAGA,Makassar,Sulawesi,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,A8478VC,,,,,NIAGA,Makassar,Sulawesi,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,BK8299MH,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,4887000.0,0.0,0.0,4887000.0
+Dec-26,BK8172LM,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,4887000.0,0.0,0.0,4887000.0
+Dec-26,BK8135LM,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,4887000.0,0.0,0.0,4887000.0
+Dec-26,BK8146LM,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,4887000.0,0.0,0.0,4887000.0
+Dec-26,BK8192MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8074MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8309MS,,,,,NIAGA,Medan,Sumatera,3,MR,On Hand - Tagihan,8569000.0,0.0,0.0,8569000.0
+Dec-26,BK8646MS,,,,,NIAGA,Medan,Sumatera,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,BK8647MS,,,,,NIAGA,Medan,Sumatera,2,MR,On Hand - Tagihan,8771000.0,0.0,0.0,8771000.0
+Dec-26,BK8094MT,,,,,NIAGA,Medan,Sumatera,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,A8330VX,,,,,NIAGA,Medan,Sumatera,13,MR,On Hand - Tagihan,2525000.0,0.0,0.0,2525000.0
+Dec-26,BK8099LM,,,,,NIAGA,Medan,Sumatera,10,MR,On Hand - Tagihan,5283000.0,0.0,0.0,5283000.0
+Dec-26,B2011SYO,,,,,PASSENGER,Medan,Sumatera,8,MR,On Hand - Tagihan,3962000.0,0.0,0.0,3962000.0
+Dec-26,BK8136LM,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,2845000.0,0.0,0.0,2845000.0
+Dec-26,BK8022LM,,,,,NIAGA,Medan,Sumatera,13,MR,On Hand - Tagihan,4874000.0,0.0,0.0,4874000.0
+Dec-26,BK8031LM,,,,,NIAGA,Medan,Sumatera,13,MR,On Hand - Tagihan,4874000.0,0.0,0.0,4874000.0
+Dec-26,BK8009MI,,,,,NIAGA,Medan,Sumatera,12,MR,On Hand - Tagihan,4887000.0,0.0,0.0,4887000.0
+Dec-26,BK8815MG,,,,,NIAGA,Medan,Sumatera,14,MR,On Hand - Tagihan,11418000.0,0.0,0.0,11418000.0
+Dec-26,BK8805MH,,,,,NIAGA,Medan,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BK8806MH,,,,,NIAGA,Medan,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BK8807MH,,,,,NIAGA,Medan,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BK8803MH,,,,,NIAGA,Medan,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BK8804MH,,,,,NIAGA,Medan,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BK8047MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8073MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8075MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8696MS,,,,,NIAGA,Medan,Sumatera,2,MR,On Hand - Tagihan,3307000.0,0.0,0.0,3307000.0
+Dec-26,BK8871MS,,,,,NIAGA,Medan,Sumatera,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,BK8191MQ,,,,,NIAGA,Medan,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BK8633MS,,,,,NIAGA,Medan,Sumatera,2,MR,On Hand - Tagihan,3307000.0,0.0,0.0,3307000.0
+Dec-26,KT8454YM,,,,,NIAGA,Bali,Bali & Nusra,7,MR,On Hand - Tagihan,3213000.0,0.0,0.0,3213000.0
+Dec-26,D8309FJ,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,D8462FI,,,,,NIAGA,Bandung,Bandung Raya,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,D8200FX,,,,,NIAGA,Bandung,Bandung Raya,1,MR,On Hand - Tagihan,4141000.0,0.0,0.0,4141000.0
+Dec-26,A8638ZH,,,,,NIAGA,Banjarmasin,Kalimantan,7,MR,On Hand - Tagihan,1926581.0,0.0,0.0,1926581.0
+Dec-26,BP8259DO,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,3518000.0,0.0,0.0,3518000.0
+Dec-26,D8873FI,,,,,NIAGA,Cirebon,Bandung Raya,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,A8024ZC,,,,,NIAGA,Padang,Sumatera,9,MR,On Hand - Tagihan,2958000.0,0.0,0.0,2958000.0
+Dec-26,A8712ZE,,,,,NIAGA,Palembang,Sumatera,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,BM8074TZ,,,,,NIAGA,Pekanbaru,Sumatera,7,MR,On Hand - Tagihan,3518000.0,0.0,0.0,3518000.0
+Dec-26,A8711ZE,,,,,NIAGA,Semarang,Jawa Tengah & DIY,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8317ZA,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,10,MR,On Hand - Tagihan,2783000.0,0.0,0.0,2783000.0
+Dec-26,A8879ZF,,,,,NIAGA,Yogyakarta,Jawa Tengah & DIY,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8832ZE,,,,,NIAGA,Banjarmasin,Kalimantan,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8407ZF,,,,,NIAGA,Banjarmasin,Kalimantan,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8148ZH,,,,,NIAGA,Banjarmasin,Kalimantan,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8928ZR,,,,,NIAGA,Banjarmasin,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8929ZR,,,,,NIAGA,Banjarmasin,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,DA1022BW,,,,,PASSENGER,Banjarmasin,Kalimantan,2,MR,On Hand - Tagihan,5223000.0,0.0,0.0,5223000.0
+Dec-26,A8440ZF,,,,,NIAGA,Banjarmasin,Kalimantan,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,DA8704QB,,,,,NIAGA,Banjarmasin,Kalimantan,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8163ZH,,,,,NIAGA,Banjarmasin,Kalimantan,7,MR,On Hand - Tagihan,3318000.0,0.0,0.0,3318000.0
+Dec-26,DA8231QC,,,,,NIAGA,Banjarmasin,Kalimantan,1,MR,On Hand - Tagihan,9200000.0,0.0,0.0,9200000.0
+Dec-26,DA8232QC,,,,,NIAGA,Banjarmasin,Kalimantan,1,MR,On Hand - Tagihan,11045000.0,0.0,0.0,11045000.0
+Dec-26,A8040ZF,,,,,NIAGA,Ambon,Maluku & Papua,8,MR,On Hand - Tagihan,2868000.0,0.0,0.0,2868000.0
+Dec-26,A8056ZF,,,,,NIAGA,Ambon,Maluku & Papua,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,KT1326ZG,,,,,PASSENGER,Samarinda,Kalimantan,3,MR,On Hand - Tagihan,5133000.0,0.0,0.0,5133000.0
+Dec-26,A8582XW,,,,,NIAGA,Samarinda,Kalimantan,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8646ZV,,,,,NIAGA,Samarinda,Kalimantan,6,MR,On Hand - Tagihan,3175000.0,0.0,0.0,3175000.0
+Dec-26,A8466ZT,,,,,NIAGA,Samarinda,Kalimantan,5,MR,On Hand - Tagihan,7628000.0,0.0,0.0,7628000.0
+Dec-26,A8919ZT,,,,,NIAGA,Samarinda,Kalimantan,4,MR,On Hand - Tagihan,17549000.0,0.0,0.0,17549000.0
+Dec-26,A8927ZR,,,,,NIAGA,Samarinda,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8926ZR,,,,,NIAGA,Samarinda,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8626VB,,,,,NIAGA,Samarinda,Kalimantan,2,MR,On Hand - Tagihan,10514000.0,0.0,0.0,10514000.0
+Dec-26,B1470HOC,,,,,PASSENGER,Manado,Sulawesi,3,MR,On Hand - Tagihan,4933000.0,0.0,0.0,4933000.0
+Dec-26,A8690XA,,,,,NIAGA,Manado,Sulawesi,12,MR,On Hand - Tagihan,4687000.0,0.0,0.0,4687000.0
+Dec-26,A8702ZE,,,,,NIAGA,Manado,Sulawesi,8,MR,On Hand - Tagihan,5948000.0,0.0,0.0,5948000.0
+Dec-26,A8875ZF,,,,,NIAGA,Manado,Sulawesi,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8149ZH,,,,,NIAGA,Manado,Sulawesi,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8942ZU,,,,,NIAGA,Manado,Sulawesi,5,MR,On Hand - Tagihan,3295000.0,0.0,0.0,3295000.0
+Dec-26,A8751ZR,,,,,NIAGA,Manado,Sulawesi,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8722VB,,,,,NIAGA,Manado,Sulawesi,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8595VC,,,,,NIAGA,Manado,Sulawesi,1,MR,On Hand - Tagihan,9000000.0,0.0,0.0,9000000.0
+Dec-26,A8441VD,,,,,NIAGA,Manado,Sulawesi,0,MR,On Hand - Tagihan,9526000.0,0.0,0.0,9526000.0
+Dec-26,BP8613DM,,,,,NIAGA,Batam,Sumatera,8,MR,On Hand - Tagihan,3068000.0,0.0,0.0,3068000.0
+Dec-26,BP8814DQ,,,,,NIAGA,Batam,Sumatera,8,MR,On Hand - Tagihan,6148000.0,0.0,0.0,6148000.0
+Dec-26,BP8412EH,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BP8570EH,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BP8503DO,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,3195000.0,0.0,0.0,3195000.0
+Dec-26,BP8637FY,,,,,NIAGA,Batam,Sumatera,10,MR,On Hand - Tagihan,5283000.0,0.0,0.0,5283000.0
+Dec-26,BP8258DO,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,3518000.0,0.0,0.0,3518000.0
+Dec-26,A8527VB,,,,,NIAGA,Pangkal Pinang,Sumatera,2,MR,On Hand - Tagihan,0.0,0.0,0.0,0.0
+Dec-26,A8522VB,,,,,NIAGA,Pangkal Pinang,Sumatera,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8453VB,,,,,NIAGA,Ternate,Maluku & Papua,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8634ZR,,,,,NIAGA,Ternate,Maluku & Papua,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8814VB,,,,,NIAGA,Kendari,Sulawesi,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8179ZH,,,,,NIAGA,Kendari,Sulawesi,7,MR,On Hand - Tagihan,2995000.0,0.0,0.0,2995000.0
+Dec-26,A8816ZF,,,,,NIAGA,Kendari,Sulawesi,7,MR,On Hand - Tagihan,6635000.0,0.0,0.0,6635000.0
+Dec-26,A8911VB,,,,,NIAGA,Abepura,Maluku & Papua,2,MR,On Hand - Tagihan,11494000.0,0.0,0.0,11494000.0
+Dec-26,A8755VB,,,,,NIAGA,Abepura,Maluku & Papua,2,MR,On Hand - Tagihan,4322000.0,0.0,0.0,4322000.0
+Dec-26,A8024VC,,,,,NIAGA,Sorong,Maluku & Papua,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8985VB,,,,,NIAGA,Sorong,Maluku & Papua,2,MR,On Hand - Tagihan,3942000.0,0.0,0.0,3942000.0
+Dec-26,A8022VC,,,,,NIAGA,Tarakan,Kalimantan,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8934VB,,,,,NIAGA,Tarakan,Kalimantan,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8963ZR,,,,,NIAGA,Pontianak,Kalimantan,3,MR,On Hand - Tagihan,8369000.0,0.0,0.0,8369000.0
+Dec-26,A8389ZT,,,,,NIAGA,Pontianak,Kalimantan,5,MR,On Hand - Tagihan,4067000.0,0.0,0.0,4067000.0
+Dec-26,A8988ZA,,,,,NIAGA,Pontianak,Kalimantan,9,MR,On Hand - Tagihan,2518000.0,0.0,0.0,2518000.0
+Dec-26,A8362ZA,,,,,NIAGA,Pontianak,Kalimantan,10,MR,On Hand - Tagihan,5083000.0,0.0,0.0,5083000.0
+Dec-26,DA8613BZ,,,,,NIAGA,Pontianak,Kalimantan,4,MR,On Hand - Tagihan,3656000.0,0.0,0.0,3656000.0
+Dec-26,BP8410EH,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BP8571EH,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,6835000.0,0.0,0.0,6835000.0
+Dec-26,BP8260DO,,,,,NIAGA,Batam,Sumatera,7,MR,On Hand - Tagihan,3518000.0,0.0,0.0,3518000.0
+Dec-26,A8105ZV,,,,,NIAGA,Palu,Sulawesi,6,MR,On Hand - Tagihan,3416000.0,0.0,0.0,3416000.0
+Dec-26,A8239VC,,,,,NIAGA,Palu,Sulawesi,1,MR,On Hand - Tagihan,8865000.0,0.0,0.0,8865000.0
+Dec-26,A8102VC,,,,,NIAGA,Palu,Sulawesi,2,MR,On Hand - Tagihan,8571000.0,0.0,0.0,8571000.0
+Dec-26,A8409VB,,,,,NIAGA,Mataram,Lainnya,2,MR,On Hand - Tagihan,8533000.0,0.0,0.0,8533000.0
+Dec-26,A8756VB,,,,,NIAGA,Mataram,Lainnya,2,MR,On Hand - Tagihan,3016000.0,0.0,0.0,3016000.0
+Dec-26,A8447ZS,,,,,NIAGA,Kupang,Lainnya,4,MR,On Hand - Tagihan,8148000.0,0.0,0.0,8148000.0
