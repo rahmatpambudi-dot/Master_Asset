@@ -2206,12 +2206,8 @@ function classifySiteGroup(row){
 }
 
 function renderSlide1(rows){
-  renderPoster(rows, 's1_', {
-    periodTop:'Active On-Hand · Owner MR',
-    barTitle:'Klasifikasi Kendaraan',
-    barKey:r=>r['Klasifikasi Kendaraan'],
-    barMeta:{NIAGA:{label:'Niaga',color:'linear-gradient(90deg,#3d6ff0,#5b8cff)'},PASSENGER:{label:'Passenger',color:'linear-gradient(90deg,#12b08c,#2fd3a8)'},MOTOR:{label:'Motor',color:'#f5b82e'},'CDP-NIAGA':{label:'CDP Niaga',color:'#a77be0'}}
-  });
+  // Disamakan dengan menu Armada On Hand: semua Owner (MR, BU, MR CDP), panel kiri = Kepemilikan
+  renderPoster(rows, 's1_', {});
 }
 
 function fmtRpShort(n){
@@ -2392,8 +2388,9 @@ function renderSlide3(rows){
 
 function updateSlideReport(rows){
   const ON_HAND = ['On Hand','On Hand - Tagihan'];
-  const mrRows = rows.filter(r=>r.Owner==='MR' && ON_HAND.includes(r.State));
-  renderSlide1(mrRows);
+  const onHandRows = rows.filter(r=>ON_HAND.includes(r.State));
+  const mrRows = onHandRows.filter(r=>r.Owner==='MR');
+  renderSlide1(onHandRows);
   renderSlide2(rows, getFiltered({ignoreMonthOnly:true}));
   renderSlide3(mrRows);
 }
