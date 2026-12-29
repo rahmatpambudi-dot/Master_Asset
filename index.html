@@ -395,14 +395,19 @@ body.page-service .sidebar-filters{display:none;}
 .svc-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:16px;}
 .svc-bar .fgroup-v{min-width:160px;}
 .svc-bar .fgroup-v.grow{flex:1;min-width:200px;}
-#svcKpi{grid-template-columns:repeat(5,1fr);}
+#svcKpi{grid-template-columns:repeat(6,1fr);}
 @media (max-width:1200px){#svcKpi{grid-template-columns:repeat(3,1fr);}}
 @media (max-width:640px){#svcKpi{grid-template-columns:repeat(2,1fr);}}
 #svcKpi .kpi.good{background:var(--teal-solid);}
+#svcKpi .kpi .label,#svcKpi .kpi .value{color:#fff !important;}
+#svcKpi .kpi .sub{color:var(--gold);}
+#svcTable th,#svcTable td{padding-left:7px;padding-right:7px;}
 #svcSiteTable th,#svcTable th{cursor:default;}
 #svcSiteTable th:hover{color:#fff;}
 #svcTable th{cursor:pointer;}
-#svcSiteTable thead th{padding:8px 10px;}
+#svcSiteTable thead th{padding:8px 7px;font-size:10.5px;}
+#svcSiteTable td{padding:9px 7px;}
+#svcSiteTable thead tr:last-child th{white-space:normal;vertical-align:bottom;}
 #svcSiteTable .grp{text-align:center;border-left:1px solid rgba(255,255,255,.25);}
 #svcSiteTable .sep{border-left:2px solid var(--line);}
 #svcSiteTable tfoot td{font-family:inherit;}
@@ -1116,12 +1121,13 @@ body.page-service .sidebar-filters{display:none;}
         <div class="svc-notice" id="svcNotice"></div>
         <div class="kpi-row" id="svcKpi"></div>
         <div class="table-panel" style="margin-bottom:16px;">
-          <div class="table-head"><div><h3>Rekap per Site</h3><p class="hint" style="margin:3px 0 0;font-size:12px;color:var(--muted)">Klik angka biru untuk lihat daftar nopol</p></div><span class="page-sub" style="margin:0" id="svcBase"></span></div>
+          <div class="table-head"><div><h3>Rekap per Site</h3><p class="hint" style="margin:3px 0 0;font-size:12px;color:var(--muted)">Klik angka biru untuk lihat daftar nopol. Utilisasi Site = utilize ÷ available, sama dengan dashboard Productivity</p></div><span class="page-sub" style="margin:0" id="svcBase"></span></div>
           <div class="table-scroll"><table id="svcSiteTable">
             <thead>
-              <tr><th rowspan="2">Site</th><th class="grp" colspan="5">Pagi</th><th class="grp" colspan="6">Siang (unit target 12.00)</th></tr>
+              <tr><th rowspan="2">Site</th><th class="grp" colspan="5">Pagi</th><th class="grp" colspan="6">Siang (unit target 12.00)</th><th class="grp" colspan="3">Final H+1</th></tr>
               <tr><th class="num">Aset</th><th class="num">Di Sheet</th><th class="num">Utilize</th><th class="num">Idle</th><th class="num">Service</th>
-              <th class="num">Target</th><th class="num">Terutilize</th><th class="num">Belum Jalan</th><th class="num">Masih Service</th><th class="num">Tanpa Update</th><th class="num">% Terutilize</th></tr>
+              <th class="num">Target</th><th class="num">Terutilize</th><th class="num">Belum Jalan</th><th class="num">Masih Service</th><th class="num">Tanpa Update</th><th class="num">% Terutilize</th>
+              <th class="num">Target Jalan</th><th class="num">% Jalan</th><th class="num">Utilisasi Site</th></tr>
             </thead><tbody id="svcSiteBody"></tbody><tfoot id="svcSiteFoot"></tfoot></table></div>
         </div>
         <div class="chart-row">
@@ -1129,7 +1135,7 @@ body.page-service .sidebar-filters{display:none;}
           <div class="panel"><h3>Jenis Service</h3><p class="hint">Jumlah unit per kategori, status pagi</p><div class="svc-chart"><canvas id="svcChartJenis"></canvas></div></div>
         </div>
         <div class="chart-row full" id="svcTrendRow">
-          <div class="panel"><h3>Trend % Terutilize After Service</h3><p class="hint">Unit target 12.00 yang sudah jalan di status siang</p><div class="svc-chart"><canvas id="svcChartTrend"></canvas></div></div>
+          <div class="panel"><h3>Trend % Terutilize After Service</h3><p class="hint">Unit target 12.00: status siang vs final H+1</p><div class="svc-chart"><canvas id="svcChartTrend"></canvas></div></div>
         </div>
         <div class="table-panel">
           <div class="table-head"><h3>Detail Unit Service <span class="page-sub" style="text-transform:none" id="svcCount"></span></h3></div>
@@ -1140,7 +1146,7 @@ body.page-service .sidebar-filters{display:none;}
           <div class="table-scroll"><table id="svcTable">
             <thead><tr><th data-k="Site">Site</th><th data-k="Nopol">Nopol</th><th data-k="Jenis Armada">Armada</th><th data-k="Jenis Service">Jenis Service</th>
               <th data-k="Target 12.00">Target 12.00</th><th data-k="Tgl Booking">Tgl Booking</th><th class="num" data-k="Umur Booking (Hari)">Umur Booking</th>
-              <th data-k="Hasil">Hasil Siang</th><th data-k="Catatan" class="svc-note">Catatan</th></tr></thead><tbody id="svcBody"></tbody></table></div>
+              <th data-k="Hasil">Hasil Siang</th><th data-k="Hasil H+1">Final H+1</th><th data-k="Catatan" class="svc-note">Catatan</th></tr></thead><tbody id="svcBody"></tbody></table></div>
         </div>
       </div>
     </section>
@@ -2867,7 +2873,12 @@ loadData();
   const AGE = 'Umur Booking (Hari)', LONG_DAYS = 3;
   const ORDER = ['NDC HCI Jababeka','NDC AHI Jababeka','NDC KLS Jababeka','NDC FBI Jababeka','NDC HCI Cikupa','NDC Sidoarjo','RDC Tamora','RDC Tallo','HUB HCI','HUB AHI','SDC Barat','SDC Timur'];
   const H = {util:'Terutilize', ready:'Selesai, belum jalan', still:'Masih service', noupd:'Belum diupdate', absent:'Tidak ada di tab Siang'};
-  const BADGE = {[H.util]:'ok', [H.ready]:'mid', [H.still]:'nonzero'};
+  const F = {run:'Jalan', no:'Tidak jalan', na:'Tidak ada data trip'};
+  const BADGE = {[H.util]:'ok', [H.ready]:'mid', [H.still]:'nonzero', [F.run]:'ok', [F.no]:'nonzero'};
+  const fin = r => r['Hasil H+1'] || 'Menunggu H+1';
+  const finBadge = r => `<span class="badge ${BADGE[fin(r)]||'mute'}">${escapeHtml(fin(r))}${Number(r['Trip H+1'])>1?` (${escapeHtml(r['Trip H+1'])} trip)`:''}</span>`;
+  const ran = rows => rows.filter(r => fin(r)===F.run).length;
+  const known = rows => rows.filter(r => [F.run,F.no].includes(fin(r))).length;
   let units = [], summary = [], sort = {k:'Site', dir:1}, started = false;
   const charts = {};
   const fmtTgl = (t, long) => { const [y,m,d] = t.split('-').map(Number);
@@ -2894,6 +2905,8 @@ loadData();
     other: ['Belum Jalan / Tanpa Update', r=>isTarget(r) && [H.ready,H.noupd,H.absent].includes(r.Hasil)]
   };
 
+  LISTS.final = ['Target Jalan (Final H+1)', r=>isTarget(r) && fin(r)===F.run];
+
   function popup(k, site){
     const [title, f] = LISTS[k], t = $('svcTanggal').value;
     const list = at(units, t).filter(r => f(r) && (!site || r.Site===site)).sort((a,b)=>bySite(a.Site,b.Site) || a.Nopol.localeCompare(b.Nopol));
@@ -2902,8 +2915,8 @@ loadData();
     const from = document.activeElement, back = document.createElement('div');
     back.className = 'npm-back'; back.id = 'npmBack';
     back.innerHTML = `<div class="npm" role="dialog" aria-modal="true" aria-label="${escapeHtml(title)}"><div class="npm-head"><div><h3>${escapeHtml(title)}: ${list.length} unit</h3><p>${escapeHtml(site || $('svcSite').value || 'Semua Site')} | ${fmtTgl(t,true)}</p></div><button type="button" class="npm-x" aria-label="Tutup">×</button></div>
-      <div class="npm-body"><table style="margin-top:14px;min-width:0"><thead><tr><th>#</th><th>Nopol</th><th>Site</th><th>Armada</th><th>Jenis Service</th><th>Tgl Booking</th><th>Umur Booking</th><th>Hasil Siang</th></tr></thead><tbody>${
-      list.map((r,i)=>`<tr><td class="no">${i+1}</td><td class="np">${escapeHtml(r.Nopol)}</td><td>${escapeHtml(r.Site)}</td><td>${escapeHtml(r['Jenis Armada'])}</td><td>${escapeHtml(r['Jenis Service'])}</td><td>${r['Tgl Booking']?fmtTgl(r['Tgl Booking']):'-'}</td><td>${r[AGE]===''?'-':escapeHtml(r[AGE])+' hari'}</td><td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td></tr>`).join('')}</tbody></table></div></div>`;
+      <div class="npm-body"><table style="margin-top:14px;min-width:0"><thead><tr><th>#</th><th>Nopol</th><th>Site</th><th>Armada</th><th>Jenis Service</th><th>Tgl Booking</th><th>Umur Booking</th><th>Hasil Siang</th><th>Final H+1</th></tr></thead><tbody>${
+      list.map((r,i)=>`<tr><td class="no">${i+1}</td><td class="np">${escapeHtml(r.Nopol)}</td><td>${escapeHtml(r.Site)}</td><td>${escapeHtml(r['Jenis Armada'])}</td><td>${escapeHtml(r['Jenis Service'])}</td><td>${r['Tgl Booking']?fmtTgl(r['Tgl Booking']):'-'}</td><td>${r[AGE]===''?'-':escapeHtml(r[AGE])+' hari'}</td><td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td><td>${finBadge(r)}</td></tr>`).join('')}</tbody></table></div></div>`;
     const close = () => { back.remove(); document.removeEventListener('keydown', esc); if(from && from.focus) from.focus(); };
     const esc = e => { if(e.key==='Escape') close(); };
     back.addEventListener('click', e=>{ if(e.target===back || e.target.classList.contains('npm-x')) close(); });
@@ -2917,7 +2930,9 @@ loadData();
     const cell = (v, sep, k) => `<td class="num${sep?' sep':''}${v===0?' z':''}">${k && v ? `<button type="button" class="svc-num" data-k="${k}" data-site="${escapeHtml(site)}" title="Lihat daftar nopol">${v}</button>` : v}</td>`;
     const res = siang ? [[n(t,H.util),'util'], [n(t,H.ready),'ready'], [n(t,H.still),'still'], [n(t,H.noupd,H.absent),'noupd']].map(([v,k])=>cell(v,0,k)).join('') + `<td class="num">${pct(n(t,H.util), t.length)}</td>`
                       : '<td class="num z">-</td>'.repeat(5);
-    return `<tr><td>${escapeHtml(name)}</td>${cell(sum(s,'Aset'),1)}${cell(sum(s,'Di Sheet'))}${cell(sum(s,'Utilize'))}${cell(sum(s,'Idle'))}${cell(sum(s,'Service'),0,'svc')}${cell(t.length,1,'target')}${res}</tr>`;
+    const av = s.filter(r=>Number(r['Available H+1'])>0), k = known(t);
+    const h1 = `${k ? cell(ran(t),1,'final') : '<td class="num sep z">-</td>'}<td class="num${k?'':' z'}">${k ? pct(ran(t),k) : '-'}</td><td class="num${av.length?'':' z'}"${av.length?` title="${sum(av,'Utilize H+1')} utilize dari ${sum(av,'Available H+1')} available"`:''}>${av.length ? pct(sum(av,'Utilize H+1'), sum(av,'Available H+1')) : '-'}</td>`;
+    return `<tr><td>${escapeHtml(name)}</td>${cell(sum(s,'Aset'),1)}${cell(sum(s,'Di Sheet'))}${cell(sum(s,'Utilize'))}${cell(sum(s,'Idle'))}${cell(sum(s,'Service'),0,'svc')}${cell(t.length,1,'target')}${res}${h1}</tr>`;
   }
 
   function table(){
@@ -2932,8 +2947,8 @@ loadData();
       return `<tr><td>${escapeHtml(r.Site)}</td><td class="mono">${escapeHtml(r.Nopol)}</td><td>${escapeHtml(r['Jenis Armada'])}</td><td>${escapeHtml(r['Jenis Service'])}</td>
         <td>${isTarget(r)?'Ya':'Tidak'}</td><td>${r['Tgl Booking']?fmtTgl(r['Tgl Booking']):'-'}</td>
         <td class="num">${age===''?'-':Number(age)>=LONG_DAYS?`<span class="badge nonzero">${age} hari</span>`:age+' hari'}</td>
-        <td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td>${notes?`<td style="white-space:normal;min-width:240px">${escapeHtml(r.Catatan||'-')}</td>`:''}</tr>`;
-    }).join('') || '<tr><td colspan="9" class="svc-empty">Tidak ada unit service untuk pilihan ini</td></tr>';
+        <td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td><td>${finBadge(r)}</td>${notes?`<td style="white-space:normal;min-width:240px">${escapeHtml(r.Catatan||'-')}</td>`:''}</tr>`;
+    }).join('') || '<tr><td colspan="10" class="svc-empty">Tidak ada unit service untuk pilihan ini</td></tr>';
   }
 
   function render(){
@@ -2941,7 +2956,10 @@ loadData();
     const tg = u.filter(isTarget), ok = n(tg,H.util), still = n(tg,H.still), other = tg.length-ok-still, nou = n(tg,H.noupd,H.absent);
     $('svcSub').textContent = fmtTgl(t, true);
     $('svcBase').textContent = `Baseline aset niaga ${s[0] ? s[0].Baseline : '-'}`;
-    $('svcNotice').textContent = siang ? '' : 'Data siang belum masuk. Hasil after service terisi setelah tab SIANG diupdate.';
+    const kn = known(tg), stamp = (s.find(r=>r['Update H+1'])||{})['Update H+1'];
+    $('svcNotice').textContent = !siang ? 'Data siang belum masuk. Hasil after service terisi setelah tab SIANG diupdate.'
+      : stamp ? '' : 'Status siang masih sementara. Angka final masuk H+1, setelah data trip di dashboard Productivity terupdate.';
+    $('svcSub').textContent += stamp ? ` | Final H+1 dari Productivity ${stamp}` : '';
     const kpi = (cls,l,v,sub,k) => `<div class="kpi ${cls}"${v>0?` data-k="${k}" role="button" tabindex="0" title="Lihat daftar nopol"`:''}><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${sub}</div></div>`;
     const w = 'menunggu data siang';
     $('svcKpi').innerHTML =
@@ -2949,7 +2967,8 @@ loadData();
       kpi('','Target Selesai 12.00', tg.length, `${u.length-tg.length} unit di luar target`, 'target') +
       kpi('good','Terutilize', siang?ok:'-', siang?`${pct(ok,tg.length)} dari target`:w, 'util') +
       kpi('bad','Masih Service', siang?still:'-', siang?`${pct(still,tg.length)} dari target`:w, 'still') +
-      kpi('','Belum Jalan / Tanpa Update', siang?other:'-', siang?`${nou} unit tanpa update status`:w, 'other');
+      kpi('','Belum Jalan / Tanpa Update', siang?other:'-', siang?`${nou} unit tanpa update status`:w, 'other') +
+      kpi('good','Jalan (Final H+1)', kn?ran(tg):'-', kn?`${pct(ran(tg),kn)} dari ${kn} unit target${kn<tg.length?' yang ada data trip':''}`:'menunggu data H+1', 'final');
 
     const sites = uniq(s.map(r=>r.Site)).sort(bySite);
     $('svcSiteBody').innerHTML = sites.map(x=>siteRow(x, s.filter(r=>r.Site===x), u.filter(r=>r.Site===x), siang)).join('');
@@ -2972,9 +2991,9 @@ loadData();
     $('svcTrendRow').style.display = days.length>1 ? '' : 'none';
     if(days.length>1){
       const D = days.map(d=>at(units,d).filter(isTarget));
-      draw('svcChartTrend', {type:'line', data:{labels:days.map(d=>fmtTgl(d)), datasets:[{label:'% terutilize', data:D.map(x=>x.length ? n(x,H.util)/x.length*100 : null), borderColor:'#128a8a', backgroundColor:'#128a8a', borderWidth:2, pointRadius:3, spanGaps:true}]},
+      draw('svcChartTrend', {type:'line', data:{labels:days.map(d=>fmtTgl(d)), datasets:[{label:'Status siang', data:D.map(x=>x.length ? n(x,H.util)/x.length*100 : null), borderColor:'#128a8a', backgroundColor:'#128a8a', borderWidth:2, pointRadius:3, spanGaps:true}, {label:'Final H+1', data:D.map(x=>known(x) ? ran(x)/known(x)*100 : null), borderColor:'#2448d8', backgroundColor:'#2448d8', borderWidth:2, pointRadius:3, spanGaps:true}]},
         options:{maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:{y:{min:0,max:100,ticks:{callback:v=>v+'%'},grid:{color:'#edf0f7'}}, x:{grid:{display:false}}},
-          plugins:{legend:{display:false}, datalabels:{display:false}, tooltip:{callbacks:{label:c=>`${n(D[c.dataIndex],H.util)} dari ${D[c.dataIndex].length} unit (${pct(n(D[c.dataIndex],H.util),D[c.dataIndex].length)})`}}}}});
+          plugins:{legend:{position:'bottom'}, datalabels:{display:false}, tooltip:{callbacks:{label:c=>{ const x = D[c.dataIndex], a = c.datasetIndex ? ran(x) : n(x,H.util), b = c.datasetIndex ? known(x) : x.length; return `${c.dataset.label}: ${a} dari ${b} unit (${pct(a,b)})`; }}}}}});
     }
     table();
   }
