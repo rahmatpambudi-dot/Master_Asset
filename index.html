@@ -410,6 +410,11 @@ body.page-service .sidebar-filters{display:none;}
 #svcSiteTable .z{color:#a9b2c7;}
 .svc-notice{background:var(--accent-soft);border-left:4px solid var(--blue-solid);color:var(--navy);border-radius:10px;padding:11px 14px;font-size:12.8px;font-weight:600;margin-bottom:16px;}
 .svc-notice:empty{display:none;}
+.svc-num{border:0;background:none;font:inherit;font-weight:700;color:var(--accent);text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 6px;margin:-2px -6px;border-radius:6px;}
+.svc-num:hover{background:var(--accent-soft);}
+.svc-num:focus-visible,#svcKpi .kpi[data-k]:focus-visible{outline:2px solid var(--gold);outline-offset:1px;}
+#svcKpi .kpi[data-k]{cursor:pointer;}
+#svcKpi .kpi[data-k]:hover{filter:brightness(1.12);}
 .badge.ok{background:#e0f3f3;color:#0d6e6e;}
 .badge.mid{background:var(--warn-soft);color:#8a5c00;}
 .badge.mute{background:#edf0f7;color:#4a5576;}
@@ -1111,7 +1116,7 @@ body.page-service .sidebar-filters{display:none;}
         <div class="svc-notice" id="svcNotice"></div>
         <div class="kpi-row" id="svcKpi"></div>
         <div class="table-panel" style="margin-bottom:16px;">
-          <div class="table-head"><h3>Rekap per Site</h3><span class="page-sub" style="margin:0" id="svcBase"></span></div>
+          <div class="table-head"><div><h3>Rekap per Site</h3><p class="hint" style="margin:3px 0 0;font-size:12px;color:var(--muted)">Klik angka biru untuk lihat daftar nopol</p></div><span class="page-sub" style="margin:0" id="svcBase"></span></div>
           <div class="table-scroll"><table id="svcSiteTable">
             <thead>
               <tr><th rowspan="2">Site</th><th class="grp" colspan="5">Pagi</th><th class="grp" colspan="6">Siang (unit target 12.00)</th></tr>
@@ -2879,11 +2884,40 @@ loadData();
   const n = (rows, ...h) => rows.filter(r => h.includes(r.Hasil)).length;
   function draw(id, cfg){ if(charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
 
+  const LISTS = {
+    svc:   ['Unit Service Pagi', ()=>true],
+    target:['Target Selesai 12.00', isTarget],
+    util:  ['Terutilize', r=>isTarget(r) && r.Hasil===H.util],
+    ready: ['Belum Jalan', r=>isTarget(r) && r.Hasil===H.ready],
+    still: ['Masih Service', r=>isTarget(r) && r.Hasil===H.still],
+    noupd: ['Tanpa Update', r=>isTarget(r) && [H.noupd,H.absent].includes(r.Hasil)],
+    other: ['Belum Jalan / Tanpa Update', r=>isTarget(r) && [H.ready,H.noupd,H.absent].includes(r.Hasil)]
+  };
+
+  function popup(k, site){
+    const [title, f] = LISTS[k], t = $('svcTanggal').value;
+    const list = at(units, t).filter(r => f(r) && (!site || r.Site===site)).sort((a,b)=>bySite(a.Site,b.Site) || a.Nopol.localeCompare(b.Nopol));
+    if(!list.length) return;
+    closeNopolPopup();
+    const from = document.activeElement, back = document.createElement('div');
+    back.className = 'npm-back'; back.id = 'npmBack';
+    back.innerHTML = `<div class="npm" role="dialog" aria-modal="true" aria-label="${escapeHtml(title)}"><div class="npm-head"><div><h3>${escapeHtml(title)}: ${list.length} unit</h3><p>${escapeHtml(site || $('svcSite').value || 'Semua Site')} | ${fmtTgl(t,true)}</p></div><button type="button" class="npm-x" aria-label="Tutup">×</button></div>
+      <div class="npm-body"><table style="margin-top:14px;min-width:0"><thead><tr><th>#</th><th>Nopol</th><th>Site</th><th>Armada</th><th>Jenis Service</th><th>Tgl Booking</th><th>Umur Booking</th><th>Hasil Siang</th></tr></thead><tbody>${
+      list.map((r,i)=>`<tr><td class="no">${i+1}</td><td class="np">${escapeHtml(r.Nopol)}</td><td>${escapeHtml(r.Site)}</td><td>${escapeHtml(r['Jenis Armada'])}</td><td>${escapeHtml(r['Jenis Service'])}</td><td>${r['Tgl Booking']?fmtTgl(r['Tgl Booking']):'-'}</td><td>${r[AGE]===''?'-':escapeHtml(r[AGE])+' hari'}</td><td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td></tr>`).join('')}</tbody></table></div></div>`;
+    const close = () => { back.remove(); document.removeEventListener('keydown', esc); if(from && from.focus) from.focus(); };
+    const esc = e => { if(e.key==='Escape') close(); };
+    back.addEventListener('click', e=>{ if(e.target===back || e.target.classList.contains('npm-x')) close(); });
+    document.addEventListener('keydown', esc);
+    document.body.appendChild(back);
+    back.querySelector('.npm-x').focus();
+  }
+
   function siteRow(name, s, u, siang){
-    const t = u.filter(isTarget), cell = (v, sep) => `<td class="num${sep?' sep':''}${v===0?' z':''}">${v}</td>`;
-    const res = siang ? [n(t,H.util), n(t,H.ready), n(t,H.still), n(t,H.noupd,H.absent)].map(v=>cell(v)).join('') + `<td class="num">${pct(n(t,H.util), t.length)}</td>`
+    const t = u.filter(isTarget), site = name==='Total' ? '' : name;
+    const cell = (v, sep, k) => `<td class="num${sep?' sep':''}${v===0?' z':''}">${k && v ? `<button type="button" class="svc-num" data-k="${k}" data-site="${escapeHtml(site)}" title="Lihat daftar nopol">${v}</button>` : v}</td>`;
+    const res = siang ? [[n(t,H.util),'util'], [n(t,H.ready),'ready'], [n(t,H.still),'still'], [n(t,H.noupd,H.absent),'noupd']].map(([v,k])=>cell(v,0,k)).join('') + `<td class="num">${pct(n(t,H.util), t.length)}</td>`
                       : '<td class="num z">-</td>'.repeat(5);
-    return `<tr><td>${escapeHtml(name)}</td>${cell(sum(s,'Aset'),1)}${cell(sum(s,'Di Sheet'))}${cell(sum(s,'Utilize'))}${cell(sum(s,'Idle'))}${cell(sum(s,'Service'))}${cell(t.length,1)}${res}</tr>`;
+    return `<tr><td>${escapeHtml(name)}</td>${cell(sum(s,'Aset'),1)}${cell(sum(s,'Di Sheet'))}${cell(sum(s,'Utilize'))}${cell(sum(s,'Idle'))}${cell(sum(s,'Service'),0,'svc')}${cell(t.length,1,'target')}${res}</tr>`;
   }
 
   function table(){
@@ -2908,14 +2942,14 @@ loadData();
     $('svcSub').textContent = fmtTgl(t, true);
     $('svcBase').textContent = `Baseline aset niaga ${s[0] ? s[0].Baseline : '-'}`;
     $('svcNotice').textContent = siang ? '' : 'Data siang belum masuk. Hasil after service terisi setelah tab SIANG diupdate.';
-    const kpi = (cls,l,v,sub) => `<div class="kpi ${cls}"><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${sub}</div></div>`;
+    const kpi = (cls,l,v,sub,k) => `<div class="kpi ${cls}"${v>0?` data-k="${k}" role="button" tabindex="0" title="Lihat daftar nopol"`:''}><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${sub}</div></div>`;
     const w = 'menunggu data siang';
     $('svcKpi').innerHTML =
-      kpi('','Service Pagi', u.length, `${pct(u.length, sum(s,'Di Sheet'))} dari ${fmtNum(sum(s,'Di Sheet'))} unit di sheet`) +
-      kpi('','Target Selesai 12.00', tg.length, `${u.length-tg.length} unit di luar target`) +
-      kpi('good','Terutilize', siang?ok:'-', siang?`${pct(ok,tg.length)} dari target`:w) +
-      kpi('bad','Masih Service', siang?still:'-', siang?`${pct(still,tg.length)} dari target`:w) +
-      kpi('','Belum Jalan / Tanpa Update', siang?other:'-', siang?`${nou} unit tanpa update status`:w);
+      kpi('','Service Pagi', u.length, `${pct(u.length, sum(s,'Di Sheet'))} dari ${fmtNum(sum(s,'Di Sheet'))} unit di sheet`, 'svc') +
+      kpi('','Target Selesai 12.00', tg.length, `${u.length-tg.length} unit di luar target`, 'target') +
+      kpi('good','Terutilize', siang?ok:'-', siang?`${pct(ok,tg.length)} dari target`:w, 'util') +
+      kpi('bad','Masih Service', siang?still:'-', siang?`${pct(still,tg.length)} dari target`:w, 'still') +
+      kpi('','Belum Jalan / Tanpa Update', siang?other:'-', siang?`${nou} unit tanpa update status`:w, 'other');
 
     const sites = uniq(s.map(r=>r.Site)).sort(bySite);
     $('svcSiteBody').innerHTML = sites.map(x=>siteRow(x, s.filter(r=>r.Site===x), u.filter(r=>r.Site===x), siang)).join('');
@@ -2968,6 +3002,9 @@ loadData();
     if(on) start();
   }));
   ['svcTanggal','svcSite'].forEach(id=>$(id).addEventListener('change', render));
+  $('svcSiteTable').addEventListener('click', e=>{ const b = e.target.closest('.svc-num'); if(b) popup(b.dataset.k, b.dataset.site); });
+  $('svcKpi').addEventListener('click', e=>{ const c = e.target.closest('[data-k]'); if(c) popup(c.dataset.k, ''); });
+  $('svcKpi').addEventListener('keydown', e=>{ const c = e.target.closest('[data-k]'); if(c && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); popup(c.dataset.k, ''); } });
   $('svcTarget').addEventListener('change', table);
   $('svcSearch').addEventListener('input', table);
   document.querySelectorAll('#svcTable th').forEach(th=>th.addEventListener('click', ()=>{
