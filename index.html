@@ -390,6 +390,32 @@ tbody tr:hover{background:#f5f8ff;}
 .slide2-summary-line{background:var(--accent-soft);color:var(--navy);border-left:4px solid var(--blue-solid);}
 @media (max-width:900px){.title-box{width:100%;}.brand{font-size:24px;}}
 
+/* ================= Service ================= */
+body.page-service .sidebar-filters{display:none;}
+.svc-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;margin-bottom:16px;}
+.svc-bar .fgroup-v{min-width:160px;}
+.svc-bar .fgroup-v.grow{flex:1;min-width:200px;}
+#svcKpi{grid-template-columns:repeat(5,1fr);}
+@media (max-width:1200px){#svcKpi{grid-template-columns:repeat(3,1fr);}}
+@media (max-width:640px){#svcKpi{grid-template-columns:repeat(2,1fr);}}
+#svcKpi .kpi.good{background:var(--teal-solid);}
+#svcSiteTable th,#svcTable th{cursor:default;}
+#svcSiteTable th:hover{color:#fff;}
+#svcTable th{cursor:pointer;}
+#svcSiteTable thead th{padding:8px 10px;}
+#svcSiteTable .grp{text-align:center;border-left:1px solid rgba(255,255,255,.25);}
+#svcSiteTable .sep{border-left:2px solid var(--line);}
+#svcSiteTable tfoot td{font-family:inherit;}
+#svcSiteTable td.num{text-align:right;font-variant-numeric:tabular-nums;}
+#svcSiteTable .z{color:#a9b2c7;}
+.svc-notice{background:var(--accent-soft);border-left:4px solid var(--blue-solid);color:var(--navy);border-radius:10px;padding:11px 14px;font-size:12.8px;font-weight:600;margin-bottom:16px;}
+.svc-notice:empty{display:none;}
+.badge.ok{background:#e0f3f3;color:#0d6e6e;}
+.badge.mid{background:var(--warn-soft);color:#8a5c00;}
+.badge.mute{background:#edf0f7;color:#4a5576;}
+.svc-empty{padding:26px;text-align:center;color:var(--muted);font-size:13px;}
+.svc-chart{position:relative;height:290px;}
+
 /* ================= Armada On Hand — poster layout ================= */
 .ohx{display:grid;grid-template-columns:290px 1fr;background:#fff;border-radius:16px;overflow:hidden;border:1px solid #e3e7f1;box-shadow:0 6px 24px rgba(22,34,74,.10);margin-bottom:20px;font-family:'Plus Jakarta Sans',sans-serif;}
 .ohx-left{position:relative;background:linear-gradient(180deg,#1b3170 0%,#142555 45%,#0e1a3f 100%);color:#fff;padding:30px 26px 22px;display:flex;flex-direction:column;overflow:hidden;}
@@ -579,6 +605,7 @@ tbody tr:hover{background:#f5f8ff;}
       <button class="nav-item" data-page="detail"><span class="nav-icon">📋</span><span class="nav-label">Detail & Highlight</span></button>
       <button class="nav-item" data-page="slide"><span class="nav-icon">🖼️</span><span class="nav-label">Laporan Slide</span></button>
       <button class="nav-item" data-page="onhand"><span class="nav-icon">🚚</span><span class="nav-label">Armada On Hand</span></button>
+      <button class="nav-item" data-page="service"><span class="nav-icon">🔧</span><span class="nav-label">Service</span></button>
     </nav>
 
     <div class="sidebar-filters">
@@ -1071,6 +1098,48 @@ tbody tr:hover{background:#f5f8ff;}
       </div>
     </section>
 
+    <!-- ============ PAGE: SERVICE ============ -->
+    <section class="page" id="page-service">
+      <h2 class="page-title">After Service Armada Niaga</h2>
+      <p class="page-sub" id="svcSub">Memuat data service…</p>
+      <div id="svcError"></div>
+      <div id="svcContent">
+        <div class="svc-bar">
+          <div class="fgroup-v"><label for="svcTanggal">Tanggal</label><select id="svcTanggal"></select></div>
+          <div class="fgroup-v"><label for="svcSite">Site</label><select id="svcSite"></select></div>
+        </div>
+        <div class="svc-notice" id="svcNotice"></div>
+        <div class="kpi-row" id="svcKpi"></div>
+        <div class="table-panel" style="margin-bottom:16px;">
+          <div class="table-head"><h3>Rekap per Site</h3><span class="page-sub" style="margin:0" id="svcBase"></span></div>
+          <div class="table-scroll"><table id="svcSiteTable">
+            <thead>
+              <tr><th rowspan="2">Site</th><th class="grp" colspan="5">Pagi</th><th class="grp" colspan="6">Siang (unit target 12.00)</th></tr>
+              <tr><th class="num">Aset</th><th class="num">Di Sheet</th><th class="num">Utilize</th><th class="num">Idle</th><th class="num">Service</th>
+              <th class="num">Target</th><th class="num">Terutilize</th><th class="num">Belum Jalan</th><th class="num">Masih Service</th><th class="num">Tanpa Update</th><th class="num">% Terutilize</th></tr>
+            </thead><tbody id="svcSiteBody"></tbody><tfoot id="svcSiteFoot"></tfoot></table></div>
+        </div>
+        <div class="chart-row">
+          <div class="panel"><h3 id="svcLokTitle">Unit Service per Site</h3><p class="hint" id="svcLokHint"></p><div class="svc-chart"><canvas id="svcChartSite"></canvas></div></div>
+          <div class="panel"><h3>Jenis Service</h3><p class="hint">Jumlah unit per kategori, status pagi</p><div class="svc-chart"><canvas id="svcChartJenis"></canvas></div></div>
+        </div>
+        <div class="chart-row full" id="svcTrendRow">
+          <div class="panel"><h3>Trend % Terutilize After Service</h3><p class="hint">Unit target 12.00 yang sudah jalan di status siang</p><div class="svc-chart"><canvas id="svcChartTrend"></canvas></div></div>
+        </div>
+        <div class="table-panel">
+          <div class="table-head"><h3>Detail Unit Service <span class="page-sub" style="text-transform:none" id="svcCount"></span></h3></div>
+          <div class="svc-bar">
+            <div class="fgroup-v"><label for="svcTarget">Kelompok</label><select id="svcTarget"><option value="">Semua unit service</option><option value="Ya">Target 12.00</option><option value="Tidak">Di luar target</option></select></div>
+            <div class="fgroup-v grow"><label for="svcSearch">Cari</label><input type="text" id="svcSearch" placeholder="nopol, site, atau jenis service"></div>
+          </div>
+          <div class="table-scroll"><table id="svcTable">
+            <thead><tr><th data-k="Site">Site</th><th data-k="Nopol">Nopol</th><th data-k="Jenis Armada">Armada</th><th data-k="Jenis Service">Jenis Service</th>
+              <th data-k="Target 12.00">Target 12.00</th><th data-k="Tgl Booking">Tgl Booking</th><th class="num" data-k="Umur Booking (Hari)">Umur Booking</th>
+              <th data-k="Hasil">Hasil Siang</th><th data-k="Catatan" class="svc-note">Catatan</th></tr></thead><tbody id="svcBody"></tbody></table></div>
+        </div>
+      </div>
+    </section>
+
     <div class="footer-note">
       Data ditarik otomatis dari CSV di GitHub. Update data cukup replace file CSV di repo — dashboard ini tidak perlu diubah.
     </div>
@@ -1084,6 +1153,8 @@ tbody tr:hover{background:#f5f8ff;}
    ============================================================ */
 const CONFIG = {
   CSV_URL: 'https://raw.githubusercontent.com/rahmatpambudi-dot/Master_Asset/main/data/asset_downtime.csv',
+  SERVICE_UNITS_URL: 'https://raw.githubusercontent.com/rahmatpambudi-dot/Master_Asset/main/data/service_units.csv',
+  SERVICE_SUMMARY_URL: 'https://raw.githubusercontent.com/rahmatpambudi-dot/Master_Asset/main/data/service_summary.csv',
 };
 
 const MONTH_ORDER = {Jan:1,Feb:2,Mar:3,Apr:4,May:5,Jun:6,Jul:7,Aug:8,Sep:9,Oct:10,Nov:11,Dec:12};
@@ -2784,6 +2855,126 @@ function goPage(p){
 }
 
 loadData();
+
+/* ===== Service (sumber: Sheets "Services 2027", baseline aset niaga) ===== */
+(function(){
+  const $ = id => document.getElementById(id);
+  const AGE = 'Umur Booking (Hari)', LONG_DAYS = 3;
+  const ORDER = ['NDC HCI Jababeka','NDC AHI Jababeka','NDC KLS Jababeka','NDC FBI Jababeka','NDC HCI Cikupa','NDC Sidoarjo','RDC Tamora','RDC Tallo','HUB HCI','HUB AHI','SDC Barat','SDC Timur'];
+  const H = {util:'Terutilize', ready:'Selesai, belum jalan', still:'Masih service', noupd:'Belum diupdate', absent:'Tidak ada di tab Siang'};
+  const BADGE = {[H.util]:'ok', [H.ready]:'mid', [H.still]:'nonzero'};
+  let units = [], summary = [], sort = {k:'Site', dir:1}, started = false;
+  const charts = {};
+  const fmtTgl = (t, long) => { const [y,m,d] = t.split('-').map(Number);
+    return new Date(y, m-1, d).toLocaleDateString('id-ID', long ? {weekday:'long',day:'numeric',month:'long',year:'numeric'} : {day:'numeric',month:'short',year:'numeric'}); };
+  const pct = (a,b) => b ? (a/b*100).toLocaleString('id-ID',{maximumFractionDigits:1})+'%' : '-';
+  const sum = (rows, k) => rows.reduce((a,r)=>a + Number(r[k]||0), 0);
+  const uniq = a => [...new Set(a)];
+  const rank = s => { const i = ORDER.indexOf(s); return i<0 ? 99 : i; };
+  const bySite = (a,b) => rank(a)-rank(b) || a.localeCompare(b);
+  const get = url => new Promise((ok, fail)=>Papa.parse(url, {download:true, header:true, skipEmptyLines:true, complete:r=>ok(r.data), error:fail}));
+  const at = (rows, t) => rows.filter(r => r.Tanggal===t && (!$('svcSite').value || r.Site===$('svcSite').value));
+  const isTarget = r => r['Target 12.00']==='Ya';
+  const hasSiang = t => summary.some(r => r.Tanggal===t && r['Ada Data Siang']==='Ya');
+  const n = (rows, ...h) => rows.filter(r => h.includes(r.Hasil)).length;
+  function draw(id, cfg){ if(charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), cfg); }
+
+  function siteRow(name, s, u, siang){
+    const t = u.filter(isTarget), cell = (v, sep) => `<td class="num${sep?' sep':''}${v===0?' z':''}">${v}</td>`;
+    const res = siang ? [n(t,H.util), n(t,H.ready), n(t,H.still), n(t,H.noupd,H.absent)].map(v=>cell(v)).join('') + `<td class="num">${pct(n(t,H.util), t.length)}</td>`
+                      : '<td class="num z">-</td>'.repeat(5);
+    return `<tr><td>${escapeHtml(name)}</td>${cell(sum(s,'Aset'),1)}${cell(sum(s,'Di Sheet'))}${cell(sum(s,'Utilize'))}${cell(sum(s,'Idle'))}${cell(sum(s,'Service'))}${cell(t.length,1)}${res}</tr>`;
+  }
+
+  function table(){
+    const t = $('svcTanggal').value, q = $('svcSearch').value.trim().toLowerCase(), g = $('svcTarget').value;
+    const all = at(units, t), notes = units.some(r=>r.Catatan);
+    const list = all.filter(r => (!g || r['Target 12.00']===g) && (!q || Object.values(r).join(' ').toLowerCase().includes(q)));
+    list.sort((a,b)=> sort.dir * (sort.k===AGE ? Number(a[AGE]||0)-Number(b[AGE]||0) : sort.k==='Site' ? bySite(a.Site,b.Site) : String(a[sort.k]).localeCompare(String(b[sort.k]))) || a.Nopol.localeCompare(b.Nopol));
+    $('svcCount').textContent = `${list.length} unit`;
+    document.querySelector('#svcTable th.svc-note').style.display = notes ? '' : 'none';
+    $('svcBody').innerHTML = list.map(r=>{
+      const age = r[AGE];
+      return `<tr><td>${escapeHtml(r.Site)}</td><td class="mono">${escapeHtml(r.Nopol)}</td><td>${escapeHtml(r['Jenis Armada'])}</td><td>${escapeHtml(r['Jenis Service'])}</td>
+        <td>${isTarget(r)?'Ya':'Tidak'}</td><td>${r['Tgl Booking']?fmtTgl(r['Tgl Booking']):'-'}</td>
+        <td class="num">${age===''?'-':Number(age)>=LONG_DAYS?`<span class="badge nonzero">${age} hari</span>`:age+' hari'}</td>
+        <td><span class="badge ${BADGE[r.Hasil]||'mute'}">${escapeHtml(r.Hasil)}</span></td>${notes?`<td style="white-space:normal;min-width:240px">${escapeHtml(r.Catatan||'-')}</td>`:''}</tr>`;
+    }).join('') || '<tr><td colspan="9" class="svc-empty">Tidak ada unit service untuk pilihan ini</td></tr>';
+  }
+
+  function render(){
+    const t = $('svcTanggal').value, s = at(summary, t), u = at(units, t), siang = hasSiang(t);
+    const tg = u.filter(isTarget), ok = n(tg,H.util), still = n(tg,H.still), other = tg.length-ok-still, nou = n(tg,H.noupd,H.absent);
+    $('svcSub').textContent = fmtTgl(t, true);
+    $('svcBase').textContent = `Baseline aset niaga ${s[0] ? s[0].Baseline : '-'}`;
+    $('svcNotice').textContent = siang ? '' : 'Data siang belum masuk. Hasil after service terisi setelah tab SIANG diupdate.';
+    const kpi = (cls,l,v,sub) => `<div class="kpi ${cls}"><div class="label">${l}</div><div class="value">${v}</div><div class="sub">${sub}</div></div>`;
+    const w = 'menunggu data siang';
+    $('svcKpi').innerHTML =
+      kpi('','Service Pagi', u.length, `${pct(u.length, sum(s,'Di Sheet'))} dari ${fmtNum(sum(s,'Di Sheet'))} unit di sheet`) +
+      kpi('','Target Selesai 12.00', tg.length, `${u.length-tg.length} unit di luar target`) +
+      kpi('good','Terutilize', siang?ok:'-', siang?`${pct(ok,tg.length)} dari target`:w) +
+      kpi('bad','Masih Service', siang?still:'-', siang?`${pct(still,tg.length)} dari target`:w) +
+      kpi('','Belum Jalan / Tanpa Update', siang?other:'-', siang?`${nou} unit tanpa update status`:w);
+
+    const sites = uniq(s.map(r=>r.Site)).sort(bySite);
+    $('svcSiteBody').innerHTML = sites.map(x=>siteRow(x, s.filter(r=>r.Site===x), u.filter(r=>r.Site===x), siang)).join('');
+    $('svcSiteFoot').innerHTML = siteRow('Total', s, u, siang);
+
+    const axis = {beginAtZero:true, ticks:{precision:0}, grid:{color:'#edf0f7'}}, lab = {color:'#fff', font:{weight:'700',size:11}, formatter:v=>v||''};
+    const L = sites.filter(x=>(siang?tg:u).some(r=>r.Site===x));
+    const ds = (name,color,f,tc) => ({label:name, data:L.map(x=>u.filter(r=>r.Site===x && f(r)).length), backgroundColor:color, borderRadius:4, maxBarThickness:26, datalabels:{color:tc||'#fff'}});
+    $('svcLokTitle').textContent = siang ? 'Hasil Target 12.00 per Site' : 'Unit Service per Site';
+    $('svcLokHint').textContent = siang ? 'Status siang, khusus unit target' : 'Status pagi, target 12.00 vs di luar target';
+    const sets = siang ? [ds('Terutilize','#128a8a',r=>isTarget(r)&&r.Hasil===H.util), ds('Belum jalan','#f5b82e',r=>isTarget(r)&&r.Hasil===H.ready,'#16224a'), ds('Masih service','#b91c2c',r=>isTarget(r)&&r.Hasil===H.still), ds('Tanpa update','#8a94ad',r=>isTarget(r)&&[H.noupd,H.absent].includes(r.Hasil))]
+                       : [ds('Target 12.00','#2448d8',isTarget), ds('Di luar target','#8a94ad',r=>!isTarget(r))];
+    draw('svcChartSite', {type:'bar', data:{labels:L, datasets:sets}, options:{indexAxis:'y', maintainAspectRatio:false, scales:{x:{...axis,stacked:true}, y:{stacked:true,grid:{display:false}}}, plugins:{legend:{position:'bottom'}, datalabels:lab}}});
+    const jn = {}; u.forEach(r=>jn[r['Jenis Service']] = (jn[r['Jenis Service']]||0)+1);
+    const J = Object.entries(jn).sort((a,b)=>b[1]-a[1]);
+    draw('svcChartJenis', {type:'bar', data:{labels:J.map(x=>x[0]), datasets:[{label:'Unit', data:J.map(x=>x[1]), backgroundColor:'#2448d8', borderRadius:4, maxBarThickness:26}]},
+      options:{indexAxis:'y', maintainAspectRatio:false, scales:{x:axis, y:{grid:{display:false}}}, plugins:{legend:{display:false}, datalabels:lab}}});
+
+    const days = uniq(summary.map(r=>r.Tanggal)).sort().filter(hasSiang).slice(-31);
+    $('svcTrendRow').style.display = days.length>1 ? '' : 'none';
+    if(days.length>1){
+      const D = days.map(d=>at(units,d).filter(isTarget));
+      draw('svcChartTrend', {type:'line', data:{labels:days.map(d=>fmtTgl(d)), datasets:[{label:'% terutilize', data:D.map(x=>x.length ? n(x,H.util)/x.length*100 : null), borderColor:'#128a8a', backgroundColor:'#128a8a', borderWidth:2, pointRadius:3, spanGaps:true}]},
+        options:{maintainAspectRatio:false, interaction:{mode:'index',intersect:false}, scales:{y:{min:0,max:100,ticks:{callback:v=>v+'%'},grid:{color:'#edf0f7'}}, x:{grid:{display:false}}},
+          plugins:{legend:{display:false}, datalabels:{display:false}, tooltip:{callbacks:{label:c=>`${n(D[c.dataIndex],H.util)} dari ${D[c.dataIndex].length} unit (${pct(n(D[c.dataIndex],H.util),D[c.dataIndex].length)})`}}}}});
+    }
+    table();
+  }
+
+  async function start(){
+    if(started) return; started = true;
+    try{
+      [units, summary] = await Promise.all([get(CONFIG.SERVICE_UNITS_URL), get(CONFIG.SERVICE_SUMMARY_URL)]);
+      if(!summary.length || !summary[0].Tanggal) throw new Error('CSV service kosong');
+      $('svcTanggal').innerHTML = uniq(summary.map(r=>r.Tanggal)).sort().reverse().map(d=>`<option value="${escapeHtml(d)}">${fmtTgl(d)}</option>`).join('');
+      $('svcSite').innerHTML = '<option value="">Semua Site</option>' + uniq(summary.map(r=>r.Site)).sort(bySite).map(v=>`<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join('');
+      $('svcContent').style.display = ''; $('svcError').innerHTML = '';
+      render();
+    }catch(e){
+      started = false;
+      $('svcContent').style.display = 'none';
+      $('svcSub').textContent = 'Data service belum bisa ditampilkan';
+      $('svcError').innerHTML = `<div class="error-box"><strong>Gagal memuat data service.</strong> Pastikan data/service_units.csv dan data/service_summary.csv sudah ada di repo. (${escapeHtml(e.message||String(e))})</div>`;
+    }
+  }
+
+  document.querySelectorAll('.nav-item').forEach(b=>b.addEventListener('click', ()=>{
+    const on = b.dataset.page==='service';
+    document.body.classList.toggle('page-service', on);
+    if(on) start();
+  }));
+  ['svcTanggal','svcSite'].forEach(id=>$(id).addEventListener('change', render));
+  $('svcTarget').addEventListener('change', table);
+  $('svcSearch').addEventListener('input', table);
+  document.querySelectorAll('#svcTable th').forEach(th=>th.addEventListener('click', ()=>{
+    sort = {k:th.dataset.k, dir: sort.k===th.dataset.k ? -sort.dir : (th.dataset.k===AGE ? -1 : 1)};
+    table();
+  }));
+})();
 
 /* ===== Fullscreen untuk screenshot ===== */
 (function(){
