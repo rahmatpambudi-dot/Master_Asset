@@ -1,0 +1,44 @@
+name: Update Service CSV
+
+on:
+  schedule:                 # jam UTC, WIB = UTC+7
+    - cron: '37 2 * * *'    # 09.37 WIB (snapshot pagi)
+    - cron: '37 6 * * *'    # 13.37 WIB (snapshot siang)
+    - cron: '37 9 * * *'    # 16.37 WIB (update terakhir)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-service
+
+jobs:
+  update-service:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v5
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install gspread google-auth
+
+      - name: Run update script
+        env:
+          GOOGLE_CREDENTIALS: ${{ secrets.GOOGLE_CREDENTIALS }}
+        run: python scripts/update_service.py
+
+      - name: Commit and push CSV
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add data/service_units.csv data/service_summary.csv
+          git diff --staged --quiet && exit 0
+          git commit -m "Auto-update service CSV $(TZ=Asia/Jakarta date +'%Y-%m-%d %H:%M')"
+          git pull --rebase
+          git push
