@@ -34,15 +34,15 @@ EXCLUDE_SITES = {'SDC FBI'}
 TARGET_JENIS = {'service rutin', 'service vendor luar'}   # kena target selesai jam 12.00
 INCLUDE_NOTES = False   # True = kolom note ikut ke CSV. Ingat: repo ini PUBLIC.
 PROD_BASE = os.environ.get('PROD_BASE', 'https://raw.githubusercontent.com/rahmatpambudi-dot/Productivity/main/')
-SDC_MAX_KOSONG = 0.2    # SDC dianggap final kalau unit tanpa data maksimal 20%
 H1_LOOKBACK = 10        # hari ke belakang yang masih disegarkan
+H1_RULE = '2'           # naikkan kalau aturan hitung H+1 berubah, supaya hari sebelumnya dihitung ulang
 # ============================================================
 
 REQUIRED = ['Tanggal', 'Nopol', 'JenisArmada', 'StatusUtilization', 'descr', 'note', 'adddate', 'KategoriUpdate']
 UNIT_COLS = ['Tanggal', 'Site', 'Nopol', 'Jenis Armada', 'Jenis Service', 'Target 12.00', 'Ada Pengganti',
              'Tgl Booking', 'Umur Booking (Hari)', 'Status Siang', 'Hasil', 'Hasil H+1', 'Trip H+1', 'Catatan']
 SUM_COLS = ['Tanggal', 'Site', 'Baseline', 'Aset', 'Di Sheet', 'Utilize', 'Idle', 'Service',
-            'Idle Belum Diupdate', 'Ada Data Siang', 'Available H+1', 'Utilize H+1', 'Update H+1']
+            'Idle Belum Diupdate', 'Ada Data Siang', 'Available H+1', 'Utilize H+1', 'Update H+1', 'Aturan H+1']
 
 UTIL, READY, STILL = 'Terutilize', 'Selesai, belum jalan', 'Masih service'
 NOUPD, ABSENT, WAIT = 'Belum diupdate', 'Tidak ada di tab Siang', 'Menunggu data siang'
@@ -310,7 +310,8 @@ def apply_h1(units, summ, assets):
     stamp = text(util['timestamp'])
     stamp_day = datetime.strptime(' '.join(stamp.split()[:3]), '%d %b %Y').date().isoformat()
     # Final hanya kalau Productivity ditarik SETELAH tanggal itu lewat (sheet PIC kadang diisi duluan)
-    days = [t for t in days if t < stamp_day and any(r.get('Update H+1') != stamp for r in summ[t])]
+    days = [t for t in days if t < stamp_day and any(
+        r.get('Update H+1') != stamp or r.get('Aturan H+1') != H1_RULE for r in summ[t])]
     if not days:
         print(f'H+1: tidak ada yang baru dari Productivity {stamp}')
         return
@@ -346,11 +347,18 @@ def apply_h1(units, summ, assets):
                             used = max(used, min(avail, used + add))
                     avail, used = round(avail), round(used)
             elif s in H1_SDC:
-                codes = [state.get(q, '.') for q, g in base.items() if g == s]
-                run = sum(c.isdigit() for c in codes)
-                if run and codes.count('.') <= SDC_MAX_KOSONG * len(codes):
-                    avail, used = run + codes.count('I'), run
-            r['Available H+1'], r['Utilize H+1'], r['Update H+1'] = avail, used, stamp
+                # Fleet Utilization SDC = UTL / AVB dari sheet Reporting Transport Barat & Timur (sama dgn Productivity).
+                # Baris rep: [site, hari, aset, avb, utl, manpower, plan, aktual]. Final kalau semua site sudah terisi.
+                d = sdc[H1_SDC[s]]
+                i = (date.fromisoformat(t) - date.fromisoformat(d['date0'])).days
+                rows = {x[0]: x for x in (d.get('rep') or {}).get('rows', []) if x[1] == i}
+                if len(rows) == len(d['sites']) and sum(x[3] or 0 for x in rows.values()) > 0:
+                    avail = sum(x[3] or 0 for x in rows.values())
+                    used = min(avail, sum(x[4] or 0 for x in rows.values()))
+                    avail, used = round(avail), round(used)
+                else:
+                    print(f'H+1 {t}: {s} baru {len(rows)} dari {len(d["sites"])} site di sheet Reporting, dikosongkan dulu')
+            r['Available H+1'], r['Utilize H+1'], r['Update H+1'], r['Aturan H+1'] = avail, used, stamp, H1_RULE
 
         for r in units.get(t, []):
             p, s = plate(r['Nopol']), r['Site']
@@ -391,7 +399,7 @@ def save(tab_values):
             o = old.get(plate(r['Nopol']), {})
             r['Hasil H+1'], r['Trip H+1'] = o.get('Hasil H+1') or WAIT_H1, o.get('Trip H+1') or ''
         for r in summ[t]:
-            for c in ('Available H+1', 'Utilize H+1', 'Update H+1'):
+            for c in ('Available H+1', 'Utilize H+1', 'Update H+1', 'Aturan H+1'):
                 r[c] = old_sum.get(r['Site'], {}).get(c) or ''
         if any(plate(r['Nopol']) not in old for r in units[t]):   # unit service baru -> hitung ulang H+1
             for r in summ[t]:
