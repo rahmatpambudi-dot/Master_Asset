@@ -2888,7 +2888,7 @@ loadData();
   const uniq = a => [...new Set(a)];
   const rank = s => { const i = ORDER.indexOf(s); return i<0 ? 99 : i; };
   const bySite = (a,b) => rank(a)-rank(b) || a.localeCompare(b);
-  const get = url => new Promise((ok, fail)=>Papa.parse(url, {download:true, header:true, skipEmptyLines:true, complete:r=>ok(r.data), error:fail}));
+  const get = url => new Promise((ok, fail)=>Papa.parse(url+'?t='+Date.now(), {download:true, header:true, skipEmptyLines:true, complete:r=>ok(r.data), error:fail}));
   const at = (rows, t) => rows.filter(r => r.Tanggal===t && (!$('svcSite').value || r.Site===$('svcSite').value));
   const isTarget = r => r['Target 12.00']==='Ya';
   const hasSiang = t => summary.some(r => r.Tanggal===t && r['Ada Data Siang']==='Ya');
